@@ -21,3 +21,8 @@ The same four source files are also maintained in the main catalogue under `Bots
 - Do not add internal project revision numbers to active filenames or content.
 - Do not add generic Ability/Mastery Level 20 mechanics to WWM unless the WWM source itself defines them; use WWM's own progression model.
 - The routine QA scope is static source integrity and content validation. Live imports, Studio checks and runtime playtests are not routine release gates.
+
+
+## Synchronization status
+
+The four source files in this repository mirror the current files under `Bots/Where Winds Meet/` in `Hollow-Equinox/RP-Bots-Full-Catalogue`. The user-sided master includes a private, one-time high-power starting profile for the user's Player Character only. Never copy that private profile into bot prompts, Character Cards, Creator's Notes, Lorebooks, NPCs or canon characters. Keep the bot-facing prompt independent and self-contained.
