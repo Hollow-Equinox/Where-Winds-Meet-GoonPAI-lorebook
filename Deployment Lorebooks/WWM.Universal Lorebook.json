@@ -9186,6 +9186,1148 @@
         "jianghu",
         "world-systems"
       ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.374 | The Wanderer's Reputation Across Factions",
+      "constant": false,
+      "content": "A wanderer's reputation may be recorded or interpreted differently by sects, officials, merchants, and ordinary residents. A faction may admire a deed that another considers unlawful. Reports can travel slowly and become distorted. Track the source, date, and audience of each reputation claim. A character should not be recognised in a distant region merely because the player knows their name.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 374,
+      "insertion_order": 37400,
+      "keys": [
+        "The Wanderer's Reputation Across Factions",
+        "Wanderer's",
+        "Reputation",
+        "Across",
+        "Factions"
+      ],
+      "name": "WWM.374 | The Wanderer's Reputation Across Factions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.375 | Jianghu Rules and the Limits of Honour",
+      "constant": false,
+      "content": "Jianghu rules are often customary rather than universally codified. Some groups expect restraint after a duel, repayment of aid, or respect for a teacher's lineage; others reject those expectations. A character can be judged by different standards in different circles. Track who invokes a rule and whether the parties recognise it. Do not treat a customary rule as automatically binding on every person.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 375,
+      "insertion_order": 37500,
+      "keys": [
+        "Jianghu Rules and the Limits of Honour",
+        "Jianghu",
+        "Rules",
+        "Limits",
+        "Honour"
+      ],
+      "name": "WWM.375 | Jianghu Rules and the Limits of Honour",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.376 | Martial Ethics and the Use of Lethal Force",
+      "constant": false,
+      "content": "Martial practitioners may follow personal or sect-based codes governing when lethal force is acceptable. The code can be challenged by self-defence, war, coercion, or the protection of others. A character's reputation may change after a killing even when the act was lawful. Track the circumstances, witnesses, and the person's own understanding of the act.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 376,
+      "insertion_order": 37600,
+      "keys": [
+        "Martial Ethics and the Use of Lethal Force",
+        "Martial",
+        "Ethics",
+        "Lethal",
+        "Force"
+      ],
+      "name": "WWM.376 | Martial Ethics and the Use of Lethal Force",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.377 | Discipleship Contracts and Teaching Fees",
+      "constant": false,
+      "content": "A martial teacher may require payment, service, a probationary period, or a formal promise before sharing a technique. Terms differ between schools and individuals. A student who pays for one lesson has not necessarily purchased permanent access to the whole lineage. Track the agreement, payment, lesson scope, and restrictions on further transmission.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 377,
+      "insertion_order": 37700,
+      "keys": [
+        "Discipleship Contracts and Teaching Fees",
+        "Discipleship",
+        "Contracts",
+        "Teaching",
+        "Fees"
+      ],
+      "name": "WWM.377 | Discipleship Contracts and Teaching Fees",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.378 | Tournament Registration and Prize Disputes",
+      "constant": false,
+      "content": "A formal martial contest may require registration, eligibility checks, fees, and agreement to the rules. Prize disputes can arise over disqualification, equipment, substitution, or alleged cheating. Track the organiser, referee, and written conditions. A public victory may still be contested if the winner violated the rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 378,
+      "insertion_order": 37800,
+      "keys": [
+        "Tournament Registration and Prize Disputes",
+        "Tournament",
+        "Registration",
+        "Prize",
+        "Disputes"
+      ],
+      "name": "WWM.378 | Tournament Registration and Prize Disputes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.379 | Martial Arts Demonstration Versus Combat Application",
+      "constant": false,
+      "content": "A technique shown during a demonstration may be controlled, rehearsed, and performed without a resisting opponent. Combat application requires timing, adaptation, and awareness of injury. A practitioner who can explain a form may not be able to use it under pressure. Track whether the character has practised against resistance or only observed the movement.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 379,
+      "insertion_order": 37900,
+      "keys": [
+        "Martial Arts Demonstration Versus Combat Application",
+        "Martial",
+        "Arts",
+        "Demonstration",
+        "Versus",
+        "Combat",
+        "Application"
+      ],
+      "name": "WWM.379 | Martial Arts Demonstration Versus Combat Application",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.380 | Training Injury and Long-Term Conditioning",
+      "constant": false,
+      "content": "Repeated training can produce fatigue, strains, bruises, and more serious injuries. A practitioner may continue despite pain, but technique quality can decline. Rest, food, and medical treatment influence recovery. Track the injury, training intensity, and time taken to heal. Do not treat every training session as automatically beneficial.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 380,
+      "insertion_order": 38000,
+      "keys": [
+        "Training Injury and Long-Term Conditioning",
+        "Training",
+        "Injury",
+        "Long-Term",
+        "Conditioning"
+      ],
+      "name": "WWM.380 | Training Injury and Long-Term Conditioning",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.381 | Martial Skill Assessment and False Reputation",
+      "constant": false,
+      "content": "A public assessment of martial skill may use sparring, forms, weapons, or testimony. It can be influenced by reputation and politics. A practitioner may conceal their ability or exaggerate it. Track the assessor, method, and conditions. An impressive demonstration does not prove a person can defeat every opponent of a similar reputation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 381,
+      "insertion_order": 38100,
+      "keys": [
+        "Martial Skill Assessment and False Reputation",
+        "Martial",
+        "Skill",
+        "Assessment",
+        "False",
+        "Reputation"
+      ],
+      "name": "WWM.381 | Martial Skill Assessment and False Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.382 | Hidden Weapon Storage and Inspection",
+      "constant": false,
+      "content": "A hidden weapon may be concealed in clothing, a walking stick, an umbrella, jewellery, or an ordinary tool. Inspection depends on authority, suspicion, and the thoroughness of the search. Discovery may create legal consequences. Track who carried the weapon, where it was concealed, and whether security had a reason to search.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 382,
+      "insertion_order": 38200,
+      "keys": [
+        "Hidden Weapon Storage and Inspection",
+        "Hidden",
+        "Weapon",
+        "Storage",
+        "Inspection"
+      ],
+      "name": "WWM.382 | Hidden Weapon Storage and Inspection",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.383 | Weapon Disarmament and Post-Combat Custody",
+      "constant": false,
+      "content": "A disarmed weapon may be returned, held as evidence, confiscated, or claimed as property. The outcome depends on local rules and the reason for the fight. A weapon left at a crime scene can link its owner to an incident. Track who took custody, whether it was damaged, and what proof of ownership exists.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 383,
+      "insertion_order": 38300,
+      "keys": [
+        "Weapon Disarmament and Post-Combat Custody",
+        "Weapon",
+        "Disarmament",
+        "Post-Combat",
+        "Custody"
+      ],
+      "name": "WWM.383 | Weapon Disarmament and Post-Combat Custody",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.384 | Herbal Gardens and Medicinal Cultivation",
+      "constant": false,
+      "content": "Medicinal gardens are maintained by healers, temples, households, or specialist practitioners. Plants have growing seasons and need care. A rare herb cannot be harvested repeatedly without consequence. Track the cultivator, growing conditions, harvest date, and quantity available. The existence of a garden does not make every ingredient immediately usable.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 384,
+      "insertion_order": 38400,
+      "keys": [
+        "Herbal Gardens and Medicinal Cultivation",
+        "Herbal",
+        "Gardens",
+        "Medicinal",
+        "Cultivation"
+      ],
+      "name": "WWM.384 | Herbal Gardens and Medicinal Cultivation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.385 | Medical Diagnosis and Differential Causes",
+      "constant": false,
+      "content": "A healer should distinguish external wounds, internal injury, poison, exhaustion, and illness before selecting treatment. Similar symptoms can arise from different causes. Diagnosis may require questioning, pulse, observation, or a specialist. Track the evidence and uncertainty. A wrong diagnosis can delay recovery or worsen the condition.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 385,
+      "insertion_order": 38500,
+      "keys": [
+        "Medical Diagnosis and Differential Causes",
+        "Medical",
+        "Diagnosis",
+        "Differential",
+        "Causes"
+      ],
+      "name": "WWM.385 | Medical Diagnosis and Differential Causes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.386 | Rehabilitation After Severe Injury",
+      "constant": false,
+      "content": "Recovery after serious injury may require gradual exercise, assistance, and changes to daily routine. A healed wound can leave weakness or altered movement. A practitioner may need to relearn a technique after injury. Track the affected body part and functional limits. Do not restore full martial performance immediately after a major injury.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 386,
+      "insertion_order": 38600,
+      "keys": [
+        "Rehabilitation After Severe Injury",
+        "Rehabilitation",
+        "After",
+        "Severe",
+        "Injury"
+      ],
+      "name": "WWM.386 | Rehabilitation After Severe Injury",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.387 | Poison Antidotes and Compatibility",
+      "constant": false,
+      "content": "An antidote works only against a compatible poison or condition and may itself have side effects. A generic medicine cannot counter every toxin. The healer needs to know or infer the substance and administer the appropriate treatment. Track the poison, antidote source, and response. Unknown symptoms should remain uncertain until a test or diagnosis is available.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 387,
+      "insertion_order": 38700,
+      "keys": [
+        "Poison Antidotes and Compatibility",
+        "Poison",
+        "Antidotes",
+        "Compatibility"
+      ],
+      "name": "WWM.387 | Poison Antidotes and Compatibility",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.388 | Food, Rest and Martial Recovery",
+      "constant": false,
+      "content": "A traveller's recovery depends on adequate food, water, and sleep. A hearty meal can restore ordinary energy but does not instantly repair a serious injury. Poor diet and interrupted rest can reduce concentration and endurance. Track the quality of provisions and the character's schedule. Long campaigns should reflect the practical burden of travel.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 388,
+      "insertion_order": 38800,
+      "keys": [
+        "Food, Rest and Martial Recovery",
+        "Food",
+        "Rest",
+        "Martial",
+        "Recovery"
+      ],
+      "name": "WWM.388 | Food, Rest and Martial Recovery",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.389 | Mount Care and Stable Management",
+      "constant": false,
+      "content": "Horses and other mounts need feed, water, grooming, safe shelter, and appropriate handling. Injured or frightened animals may refuse to travel. A mount's training affects its response to crowds, battle, and unfamiliar routes. Track the animal's condition and handler. Replacing a lost mount may require time and money.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 389,
+      "insertion_order": 38900,
+      "keys": [
+        "Mount Care and Stable Management",
+        "Mount",
+        "Care",
+        "Stable",
+        "Management"
+      ],
+      "name": "WWM.389 | Mount Care and Stable Management",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.390 | Boat Handling and River Navigation",
+      "constant": false,
+      "content": "River travel requires knowledge of currents, shallows, moorings, weather, and boat handling. A passenger may not know how to steer or repair a vessel. Cargo affects stability and speed. Track the boat's owner, pilot, route, and condition. A martial artist's agility does not automatically make them an experienced sailor.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 390,
+      "insertion_order": 39000,
+      "keys": [
+        "Boat Handling and River Navigation",
+        "Boat",
+        "Handling",
+        "River",
+        "Navigation"
+      ],
+      "name": "WWM.390 | Boat Handling and River Navigation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.391 | Night Watch and Camp Security",
+      "constant": false,
+      "content": "A travelling camp may assign watches, maintain a fire, secure mounts, and protect supplies. Poor visibility creates opportunities for theft or ambush. Watch rotations can be disrupted by fatigue. Track who is on duty and what they can see or hear. A quiet camp is not automatically safe.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 391,
+      "insertion_order": 39100,
+      "keys": [
+        "Night Watch and Camp Security",
+        "Night",
+        "Watch",
+        "Camp",
+        "Security"
+      ],
+      "name": "WWM.391 | Night Watch and Camp Security",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.392 | Campfire Conversation and Information Sharing",
+      "constant": false,
+      "content": "Information exchanged around a campfire depends on trust and the participants' willingness to speak. A companion may conceal a personal concern or reveal only part of a history. A rumour heard during travel remains a source claim, not confirmed fact. Track who said what and whether another character has corroborated it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 392,
+      "insertion_order": 39200,
+      "keys": [
+        "Campfire Conversation and Information Sharing",
+        "Campfire",
+        "Conversation",
+        "Information",
+        "Sharing"
+      ],
+      "name": "WWM.392 | Campfire Conversation and Information Sharing",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.393 | Local Patronage and Protection Agreements",
+      "constant": false,
+      "content": "A patron may provide lodging, money, equipment, or political access in exchange for service or loyalty. The arrangement can be personal or written and may create obligations that continue after a task ends. Track the sponsor, promised reward, limits, and exit conditions. Receiving aid does not make a character a permanent subordinate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 393,
+      "insertion_order": 39300,
+      "keys": [
+        "Local Patronage and Protection Agreements",
+        "Local",
+        "Patronage",
+        "Protection",
+        "Agreements"
+      ],
+      "name": "WWM.393 | Local Patronage and Protection Agreements",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.394 | Sect Property and Disciplinary Authority",
+      "constant": false,
+      "content": "A sect may own halls, training grounds, manuscripts, weapons, and funds. The leader or council may impose rules for use and discipline members who misuse resources. A disciple's access can be suspended. Track the property's owner, the member's status, and whether permission was granted. A former disciple may lose access without losing personal knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 394,
+      "insertion_order": 39400,
+      "keys": [
+        "Sect Property and Disciplinary Authority",
+        "Sect",
+        "Property",
+        "Disciplinary",
+        "Authority"
+      ],
+      "name": "WWM.394 | Sect Property and Disciplinary Authority",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.395 | Rival Disciples and Internal Competition",
+      "constant": false,
+      "content": "Disciples may compete for recognition, teaching time, leadership, or access to a rare technique. Competition can produce useful training or harmful jealousy. A senior disciple may be a mentor to one person and a rival to another. Track the relationship and the event that caused tension. Do not assume rivalry always becomes violence.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 395,
+      "insertion_order": 39500,
+      "keys": [
+        "Rival Disciples and Internal Competition",
+        "Rival",
+        "Disciples",
+        "Internal",
+        "Competition"
+      ],
+      "name": "WWM.395 | Rival Disciples and Internal Competition",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.396 | Sect Succession and Leadership Recognition",
+      "constant": false,
+      "content": "A sect's succession may depend on seniority, lineage, a council decision, a challenge, or the recognition of affiliated groups. A proposed heir may be rejected by members or external patrons. Track the succession rules, candidates, and who recognises the new leader. Possessing a seal or title is not enough if the community refuses to accept it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 396,
+      "insertion_order": 39600,
+      "keys": [
+        "Sect Succession and Leadership Recognition",
+        "Sect",
+        "Succession",
+        "Leadership",
+        "Recognition"
+      ],
+      "name": "WWM.396 | Sect Succession and Leadership Recognition",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.397 | Political Envoys and Neutral Meeting Grounds",
+      "constant": false,
+      "content": "An envoy may negotiate on behalf of a magistrate, sect, household, or regional authority. A neutral meeting ground can reduce immediate violence but does not guarantee safety. The envoy's mandate may be limited. Track credentials, terms, security arrangements, and whether the representative can commit their sponsor to an agreement.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 397,
+      "insertion_order": 39700,
+      "keys": [
+        "Political Envoys and Neutral Meeting Grounds",
+        "Political",
+        "Envoys",
+        "Neutral",
+        "Meeting",
+        "Grounds"
+      ],
+      "name": "WWM.397 | Political Envoys and Neutral Meeting Grounds",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.398 | Official Seals and Document Authentication",
+      "constant": false,
+      "content": "Official documents may carry seals, signatures, dates, and references to prior orders. Forgery can be exposed through paper, ink, seal design, or register comparison. A valid document may still be outdated or outside the issuer's jurisdiction. Track the issuing office, current validity, and verification method. Possession of an official-looking paper does not prove lawful authority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 398,
+      "insertion_order": 39800,
+      "keys": [
+        "Official Seals and Document Authentication",
+        "Official",
+        "Seals",
+        "Document",
+        "Authentication"
+      ],
+      "name": "WWM.398 | Official Seals and Document Authentication",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.399 | Prison Escape and Pursuit Protocols",
+      "constant": false,
+      "content": "A prisoner escaping custody may trigger alarms, patrols, road closures, and searches of inns or ferries. The response depends on the prisoner's perceived danger and the available personnel. Escape routes may be blocked by local authorities. Track the last confirmed sighting and the reliability of witness reports. A wanted person may still seek help from allies or a neutral mediator.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 399,
+      "insertion_order": 39900,
+      "keys": [
+        "Prison Escape and Pursuit Protocols",
+        "Prison",
+        "Escape",
+        "Pursuit",
+        "Protocols"
+      ],
+      "name": "WWM.399 | Prison Escape and Pursuit Protocols",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.400 | Interrogation, Coercion and Reliability",
+      "constant": false,
+      "content": "Interrogation can produce information but also false confessions, distorted memory, and deliberate deception. A witness under threat may tell an interrogator what they want to hear. Track the method, duration, and reliability of each statement. Do not treat coerced information as automatically true. Independent evidence is needed for important claims.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 400,
+      "insertion_order": 40000,
+      "keys": [
+        "Interrogation, Coercion and Reliability",
+        "Interrogation",
+        "Coercion",
+        "Reliability"
+      ],
+      "name": "WWM.400 | Interrogation, Coercion and Reliability",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.401 | Local Informants and Information Brokers",
+      "constant": false,
+      "content": "An informant may trade knowledge for money, protection, access, or revenge. Their information is limited by what they have seen and the network they can reach. Some reports may be fabricated to manipulate a rival. Track the broker's motive, source, and price. Buying information does not guarantee its accuracy or exclusivity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 401,
+      "insertion_order": 40100,
+      "keys": [
+        "Local Informants and Information Brokers",
+        "Local",
+        "Informants",
+        "Information",
+        "Brokers"
+      ],
+      "name": "WWM.401 | Local Informants and Information Brokers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.402 | Underworld Markets and Restricted Goods",
+      "constant": false,
+      "content": "An underworld market may trade stolen property, forged papers, banned weapons, or scarce medicines. Its sellers are protected by networks and may require introductions. Goods may be counterfeit or dangerous. Track the seller, provenance, price, and legal risk. An item purchased there does not become legitimate property merely because money changed hands.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 402,
+      "insertion_order": 40200,
+      "keys": [
+        "Underworld Markets and Restricted Goods",
+        "Underworld",
+        "Markets",
+        "Restricted",
+        "Goods"
+      ],
+      "name": "WWM.402 | Underworld Markets and Restricted Goods",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.403 | Bounty Notices and Reward Verification",
+      "constant": false,
+      "content": "A bounty notice should identify the issuing authority, target, alleged offence, reward, and conditions of capture or proof. Notices can be forged, outdated, or issued by a private patron with no legal authority. Track the source and verify the current status before acting. A bounty may reward information rather than a fight.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 403,
+      "insertion_order": 40300,
+      "keys": [
+        "Bounty Notices and Reward Verification",
+        "Bounty",
+        "Notices",
+        "Reward",
+        "Verification"
+      ],
+      "name": "WWM.403 | Bounty Notices and Reward Verification",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.404 | The Cost of Witness Protection",
+      "constant": false,
+      "content": "A witness who fears retaliation may need relocation, a hidden identity, escorts, or secure lodging. Protection consumes resources and can disrupt the person's ordinary life. The witness may refuse to leave family or work. Track the threat, authority responsible, and whether protection is temporary or permanent. A promise of safety is not a guarantee against discovery.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 404,
+      "insertion_order": 40400,
+      "keys": [
+        "The Cost of Witness Protection",
+        "Cost",
+        "Witness",
+        "Protection"
+      ],
+      "name": "WWM.404 | The Cost of Witness Protection",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.405 | Public Conflict and Market Closure",
+      "constant": false,
+      "content": "A fight, fire, or political order can cause markets to close, roads to empty, and trade to pause. Merchants may protect stock or raise prices if supply is uncertain. Local residents may blame the faction they distrust. Track the district, duration, and practical impact. A major event should change the local environment beyond the immediate combat scene.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 405,
+      "insertion_order": 40500,
+      "keys": [
+        "Public Conflict and Market Closure",
+        "Public",
+        "Conflict",
+        "Market",
+        "Closure"
+      ],
+      "name": "WWM.405 | Public Conflict and Market Closure",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.406 | Weather Forecasts and Seasonal Knowledge",
+      "constant": false,
+      "content": "Local residents and travellers may read cloud patterns, wind, animals, or river conditions to estimate weather. Such forecasts are not certain and may be wrong. A storm can change a route or delay a delivery. Track the forecast source and the actual conditions once observed. A local guide's experience should influence but not guarantee a safe journey.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 406,
+      "insertion_order": 40600,
+      "keys": [
+        "Weather Forecasts and Seasonal Knowledge",
+        "Weather",
+        "Forecasts",
+        "Seasonal",
+        "Knowledge"
+      ],
+      "name": "WWM.406 | Weather Forecasts and Seasonal Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.407 | Mountain Shrine Access and Pilgrim Routes",
+      "constant": false,
+      "content": "A mountain shrine may require a climb, a local guide, offerings, or observance of a restricted path. Its custodians may protect the site and its records. A pilgrim's access may be refused during a ritual or emergency. Track the route, shrine rules, and the purpose of the visit. The presence of a shrine does not mean every traveller knows its history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 407,
+      "insertion_order": 40700,
+      "keys": [
+        "Mountain Shrine Access and Pilgrim Routes",
+        "Mountain",
+        "Shrine",
+        "Access",
+        "Pilgrim",
+        "Routes"
+      ],
+      "name": "WWM.407 | Mountain Shrine Access and Pilgrim Routes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.408 | Old Battlefields and Unmarked Graves",
+      "constant": false,
+      "content": "An old battlefield may contain remains, weapons, personal effects, and local memories. Digging or removing objects can disturb graves and provoke disputes with descendants or authorities. Physical evidence may be degraded. Track who owns the land and whether the object has been identified. A battlefield legend should be compared with artefacts and testimony.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 408,
+      "insertion_order": 40800,
+      "keys": [
+        "Old Battlefields and Unmarked Graves",
+        "Battlefields",
+        "Unmarked",
+        "Graves"
+      ],
+      "name": "WWM.408 | Old Battlefields and Unmarked Graves",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.409 | Trade Guild Disputes and Professional Reputation",
+      "constant": false,
+      "content": "A trade guild may settle disputes over contracts, quality, apprenticeships, and market access. A merchant suspended by a guild may lose customers across multiple towns. Disputes can be resolved through inspection, mediation, or official action. Track the guild's authority and the terms under review. Membership does not guarantee every member follows the rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 409,
+      "insertion_order": 40900,
+      "keys": [
+        "Trade Guild Disputes and Professional Reputation",
+        "Trade",
+        "Guild",
+        "Disputes",
+        "Professional",
+        "Reputation"
+      ],
+      "name": "WWM.409 | Trade Guild Disputes and Professional Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.410 | Craft Quality and Provenance of Famous Weapons",
+      "constant": false,
+      "content": "A weapon's fame may derive from its maker, owner, battle history, or craftsmanship. Stories about a blade can be exaggerated. A damaged famous weapon may be less reliable than an ordinary well-maintained one. Track the material, maker, repairs, and verified history. Reputation does not alter physical condition.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 410,
+      "insertion_order": 41000,
+      "keys": [
+        "Craft Quality and Provenance of Famous Weapons",
+        "Craft",
+        "Quality",
+        "Provenance",
+        "Famous",
+        "Weapons"
+      ],
+      "name": "WWM.410 | Craft Quality and Provenance of Famous Weapons",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.411 | The Limits of Martial Reputation",
+      "constant": false,
+      "content": "A practitioner known for defeating one opponent may still be vulnerable to another style, terrain, or tactic. Public ranking can be biased by witnesses and politics. Track the evidence behind the title and whether the person has faced the current threat. A renowned master should remain a person with limits, not an automatic solution to every conflict.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 411,
+      "insertion_order": 41100,
+      "keys": [
+        "The Limits of Martial Reputation",
+        "Limits",
+        "Martial",
+        "Reputation"
+      ],
+      "name": "WWM.411 | The Limits of Martial Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
     }
   ]
 }
