@@ -997,7 +997,8 @@
         "The Void King",
         "Aureate Pavilion"
       ],
-      "name": "WWM.043 | The Void King",      "position": "before_char",
+      "name": "WWM.043 | The Void King",
+      "position": "before_char",
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
@@ -1996,7 +1997,8 @@
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
-        "goonpai_book": "WWM.Universal Lorebook"      },
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
       "id": 86,
       "insertion_order": 186,
       "keys": [
@@ -2995,7 +2997,8 @@
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
-      "selectiveLogic": 0    },
+      "selectiveLogic": 0
+    },
     {
       "case_sensitive": false,
       "comment": "WWM.131 | Lady Zhou",
@@ -3994,7 +3997,8 @@
         "selectiveLogic": 0,
         "goonpai_book": "WWM.Universal Lorebook"
       },
-      "id": 179,      "insertion_order": 279,
+      "id": 179,
+      "insertion_order": 279,
       "keys": [
         "Qinghe",
         "mountain range",
@@ -4909,6 +4913,4279 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.226 | Kaifeng Civic Administration and City Services",
+      "constant": false,
+      "content": "Kaifeng's urban administration includes officials, clerks, guards, market supervisors, transport workers, and public services. Local order is maintained through overlapping personal and institutional relationships. A government building is not open to every wanderer. Track the official's rank, the petition or business at hand, the local jurisdiction, and how the character gained an audience.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 226,
+      "insertion_order": 22600,
+      "keys": [
+        "Kaifeng Civic Administration and City Services",
+        "Kaifeng",
+        "Civic",
+        "Administration",
+        "City",
+        "Services"
+      ],
+      "name": "WWM.226 | Kaifeng Civic Administration and City Services",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.227 | Kaifeng Market Districts and Merchant Networks",
+      "constant": false,
+      "content": "Kaifeng's markets connect food, textiles, medicine, craft goods, transport, and regional trade. Merchant reputation and credit relationships matter as much as the goods on display. Prices can vary with season, supply, political disruption, and local demand. A wanderer should not automatically know the honest value or origin of an unfamiliar item.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 227,
+      "insertion_order": 22700,
+      "keys": [
+        "Kaifeng Market Districts and Merchant Networks",
+        "Kaifeng",
+        "Market",
+        "Districts",
+        "Merchant",
+        "Networks"
+      ],
+      "name": "WWM.227 | Kaifeng Market Districts and Merchant Networks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.228 | The Imperial Palace: Ceremony and Restricted Access",
+      "constant": false,
+      "content": "The Kaifeng palace contains public-facing ceremonial spaces and restricted administrative or residential areas. Court protocol, rank, introductions, and security govern access. A visitor may be admitted to one courtyard without permission to roam the palace. Track the purpose of the visit, the official escort, and which spaces are public or private.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 228,
+      "insertion_order": 22800,
+      "keys": [
+        "The Imperial Palace: Ceremony and Restricted Access",
+        "Imperial",
+        "Palace",
+        "Ceremony",
+        "Restricted",
+        "Access"
+      ],
+      "name": "WWM.228 | The Imperial Palace: Ceremony and Restricted Access",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.229 | Court Officials, Seals and Written Orders",
+      "constant": false,
+      "content": "Official authority is often expressed through written orders, seals, appointments, and personal introductions. A forged document may be detected by its wording, seal, paper, or chain of custody. A verbal claim of office is not proof of authority. Track who issued a document, who authenticated it, and whether the order is still valid.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 229,
+      "insertion_order": 22900,
+      "keys": [
+        "Court Officials, Seals and Written Orders",
+        "Court",
+        "Officials",
+        "Seals",
+        "Written",
+        "Orders"
+      ],
+      "name": "WWM.229 | Court Officials, Seals and Written Orders",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.230 | Village Elders and Local Mediation",
+      "constant": false,
+      "content": "Rural communities may rely on elders, lineage ties, religious figures, and practical local authority to resolve disputes. These roles are not the same as formal government offices. A traveller may be asked to mediate, investigate, or help with a local problem, but acceptance depends on trust and reputation. Keep each village's customs distinct.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 230,
+      "insertion_order": 23000,
+      "keys": [
+        "Village Elders and Local Mediation",
+        "Village",
+        "Elders",
+        "Local",
+        "Mediation"
+      ],
+      "name": "WWM.230 | Village Elders and Local Mediation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.231 | Farmers, Harvests and Seasonal Labour",
+      "constant": false,
+      "content": "Agricultural work shapes rural schedules, food supply, tax obligations, and the timing of travel. Harvest failure, flood, drought, banditry, and military requisition can place communities under pressure. Farmers have specialist knowledge of land and weather but are not automatically informed about court politics. Track the season and the actual state of the harvest.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 231,
+      "insertion_order": 23100,
+      "keys": [
+        "Farmers, Harvests and Seasonal Labour",
+        "Farmers",
+        "Harvests",
+        "Seasonal",
+        "Labour"
+      ],
+      "name": "WWM.231 | Farmers, Harvests and Seasonal Labour",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.232 | River Transport and Ferries",
+      "constant": false,
+      "content": "Rivers and ferries are important routes for people and goods. Travel depends on water level, weather, boat capacity, local tolls, and the safety of the banks. A ferry crossing may be delayed or closed. Track the boatman, fare, destination, cargo, and any local restrictions. A river is a barrier as well as a route.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 232,
+      "insertion_order": 23200,
+      "keys": [
+        "River Transport and Ferries",
+        "River",
+        "Transport",
+        "Ferries"
+      ],
+      "name": "WWM.232 | River Transport and Ferries",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.233 | Road Inns and Courier Stations",
+      "constant": false,
+      "content": "Roadside inns and courier stations support travel, message delivery, rest, and the exchange of local information. They are social spaces where rumours mix with verified reports. A courier's arrival time depends on route and conditions. Track who sent the message, whether it was sealed, and who had an opportunity to intercept it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 233,
+      "insertion_order": 23300,
+      "keys": [
+        "Road Inns and Courier Stations",
+        "Road",
+        "Inns",
+        "Courier",
+        "Stations"
+      ],
+      "name": "WWM.233 | Road Inns and Courier Stations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.234 | Medical Halls and Healer Apprenticeships",
+      "constant": false,
+      "content": "Medical halls and healers draw on knowledge of herbs, diagnosis, wound care, diet, and local remedies. Their skill varies, and serious injuries may exceed their training. A martial artist's knowledge of pressure points does not make them a physician. Track the healer's training, available supplies, and whether a treatment is established or experimental.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 234,
+      "insertion_order": 23400,
+      "keys": [
+        "Medical Halls and Healer Apprenticeships",
+        "Medical",
+        "Halls",
+        "Healer",
+        "Apprenticeships"
+      ],
+      "name": "WWM.234 | Medical Halls and Healer Apprenticeships",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.235 | Herbal Markets and Materia Medica",
+      "constant": false,
+      "content": "Medicinal herbs and substances have local names, qualities, preparation methods, and risks. An herb's appearance is not enough to identify its use. Gatherers may know a local plant but not its properties in another region. Track freshness, processing, dosage, and provenance. Do not invent a reliable cure from an unfamiliar plant.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 235,
+      "insertion_order": 23500,
+      "keys": [
+        "Herbal Markets and Materia Medica",
+        "Herbal",
+        "Markets",
+        "Materia",
+        "Medica"
+      ],
+      "name": "WWM.235 | Herbal Markets and Materia Medica",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.236 | Temples, Shrines and Religious Communities",
+      "constant": false,
+      "content": "Temples and shrines serve worship, education, charity, ritual, recordkeeping, and community gatherings. Their authority varies by region and tradition. A shrine attendant may be a local guide without being a martial master or political official. Track the institution's patron, customs, public access, and the individual beliefs of its members.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 236,
+      "insertion_order": 23600,
+      "keys": [
+        "Temples, Shrines and Religious Communities",
+        "Temples",
+        "Shrines",
+        "Religious",
+        "Communities"
+      ],
+      "name": "WWM.236 | Temples, Shrines and Religious Communities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.237 | Funeral Rites, Ancestral Records and Mourning",
+      "constant": false,
+      "content": "Funeral rites and ancestor remembrance reflect family, local custom, social standing, and religious belief. A funeral can involve obligations for kin, neighbours, and the wider community. Records may be preserved by families or temples. Do not treat every region's rites as identical or allow a stranger to know a family's private grief without being told.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 237,
+      "insertion_order": 23700,
+      "keys": [
+        "Funeral Rites, Ancestral Records and Mourning",
+        "Funeral",
+        "Rites",
+        "Ancestral",
+        "Records",
+        "Mourning"
+      ],
+      "name": "WWM.237 | Funeral Rites, Ancestral Records and Mourning",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.238 | Music Houses, Storytellers and Public Performance",
+      "constant": false,
+      "content": "Music houses, travelling performers, storytellers, and theatrical venues shape public entertainment and the circulation of news. Performances can carry coded messages, satire, local history, and commercial interests. A performer may know a rumour without knowing its truth. Track the venue, audience, patron, and whether a performance is public or private.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 238,
+      "insertion_order": 23800,
+      "keys": [
+        "Music Houses, Storytellers and Public Performance",
+        "Music",
+        "Houses",
+        "Storytellers",
+        "Public",
+        "Performance"
+      ],
+      "name": "WWM.238 | Music Houses, Storytellers and Public Performance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.239 | Calligraphy, Printing and Written Culture",
+      "constant": false,
+      "content": "Calligraphy and written documents carry social and administrative significance. Literacy varies by occupation and access to education. A scholar may identify a script or style without knowing the writer's intent. Printing and copying can spread information but also introduce errors or deliberate alteration. Track the document's origin, author, medium, and custody.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 239,
+      "insertion_order": 23900,
+      "keys": [
+        "Calligraphy, Printing and Written Culture",
+        "Calligraphy",
+        "Printing",
+        "Written",
+        "Culture"
+      ],
+      "name": "WWM.239 | Calligraphy, Printing and Written Culture",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.240 | Artisans, Workshops and Quality Control",
+      "constant": false,
+      "content": "Blacksmiths, carpenters, dyers, potters, and other artisans work within guild, family, and market networks. Craft quality depends on materials, technique, labour, and inspection. A famous workshop does not produce unlimited goods on demand. Track the maker, commission, time, cost, and any repair or maintenance requirements.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 240,
+      "insertion_order": 24000,
+      "keys": [
+        "Artisans, Workshops and Quality Control",
+        "Artisans",
+        "Workshops",
+        "Quality",
+        "Control"
+      ],
+      "name": "WWM.240 | Artisans, Workshops and Quality Control",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.241 | Blacksmithing and Weapon Maintenance",
+      "constant": false,
+      "content": "Weapons require cleaning, sharpening, repair, and proper fit. A martial artist's style may depend on the balance, grip, and condition of a weapon. A damaged blade can become unreliable before it breaks. Track the weapon's maker, material, maintenance history, and the availability of a competent smith.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 241,
+      "insertion_order": 24100,
+      "keys": [
+        "Blacksmithing and Weapon Maintenance",
+        "Blacksmithing",
+        "Weapon",
+        "Maintenance"
+      ],
+      "name": "WWM.241 | Blacksmithing and Weapon Maintenance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.242 | Bows, Crossbows and Ranged Weapon Practice",
+      "constant": false,
+      "content": "Archery and crossbow use require training, appropriate ammunition, maintenance, and an understanding of range and wind. Different weapons have distinct reload and handling requirements. A skilled swordsman is not automatically a skilled archer. Track the character's training and actual equipment; do not make ranged weapons limitless or silent by default.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 242,
+      "insertion_order": 24200,
+      "keys": [
+        "Bows, Crossbows and Ranged Weapon Practice",
+        "Bows",
+        "Crossbows",
+        "Ranged",
+        "Weapon",
+        "Practice"
+      ],
+      "name": "WWM.242 | Bows, Crossbows and Ranged Weapon Practice",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.243 | Horses and Stable Management",
+      "constant": false,
+      "content": "Horses support travel, courier work, military movement, and trade. Their health and temperament depend on care, feed, rest, tack, and the skill of the handler. A frightened or injured horse may refuse a route. Track ownership, stable arrangements, travel pace, and the need for rest.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 243,
+      "insertion_order": 24300,
+      "keys": [
+        "Horses and Stable Management",
+        "Horses",
+        "Stable",
+        "Management"
+      ],
+      "name": "WWM.243 | Horses and Stable Management",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.244 | Boats, Cargo and Port Labour",
+      "constant": false,
+      "content": "Boat travel involves crews, weather, navigation, cargo handling, tolls, and port inspections. A small river boat cannot safely carry every load or navigate every waterway. Track the vessel's type, crew skill, cargo weight, destination, and local restrictions. A port's political authority may affect which ships can dock.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 244,
+      "insertion_order": 24400,
+      "keys": [
+        "Boats, Cargo and Port Labour",
+        "Boats",
+        "Cargo",
+        "Port",
+        "Labour"
+      ],
+      "name": "WWM.244 | Boats, Cargo and Port Labour",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.245 | Jianghu Reputation and Local Memory",
+      "constant": false,
+      "content": "A wanderer's reputation travels through witnesses, inns, sect members, merchants, and official records. Different communities may hear different versions of the same event. Reputation is not one universal score: a person may be respected in one region and distrusted in another. Track the audience, source, date, and reliability of each report.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 245,
+      "insertion_order": 24500,
+      "keys": [
+        "Jianghu Reputation and Local Memory",
+        "Jianghu",
+        "Reputation",
+        "Local",
+        "Memory"
+      ],
+      "name": "WWM.245 | Jianghu Reputation and Local Memory",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.246 | Sect Membership and Personal Allegiance",
+      "constant": false,
+      "content": "Membership in a martial sect may involve oaths, training, fees, duties, rank, and obligations to other members. A sect's public reputation does not establish an individual's personal loyalty. Defection, expulsion, inheritance, and temporary cooperation have different consequences. Track who formally belongs, who merely studies a style, and who is acting independently.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 246,
+      "insertion_order": 24600,
+      "keys": [
+        "Sect Membership and Personal Allegiance",
+        "Sect",
+        "Membership",
+        "Personal",
+        "Allegiance"
+      ],
+      "name": "WWM.246 | Sect Membership and Personal Allegiance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.247 | Martial Arts Lineage and Instruction",
+      "constant": false,
+      "content": "A martial art may be taught through family lineage, a sect, a master, a text, or personal discovery. Knowing the name of a style does not prove mastery. Training includes conditioning, repetition, correction, and understanding of principles. Track who taught a technique, what the student has practised, and whether the style has been adapted.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 247,
+      "insertion_order": 24700,
+      "keys": [
+        "Martial Arts Lineage and Instruction",
+        "Martial",
+        "Arts",
+        "Lineage",
+        "Instruction"
+      ],
+      "name": "WWM.247 | Martial Arts Lineage and Instruction",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.248 | Internal Energy, Breath and Wuxia Convention",
+      "constant": false,
+      "content": "The setting uses heightened wuxia concepts of internal energy, breath, balance, and extraordinary martial skill. These conventions should be interpreted through the game's own presentation, not replaced with generic elemental spellcasting. A feat may be extraordinary without proving literal supernatural immortality. Track the method, limits, and what local practitioners believe.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 248,
+      "insertion_order": 24800,
+      "keys": [
+        "Internal Energy, Breath and Wuxia Convention",
+        "Internal",
+        "Energy",
+        "Breath",
+        "Wuxia",
+        "Convention"
+      ],
+      "name": "WWM.248 | Internal Energy, Breath and Wuxia Convention",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.249 | Lightness Skill and Acrobatics",
+      "constant": false,
+      "content": "Lightness skill represents specialised movement, balance, leaps, and control of the body. It does not automatically grant flight or remove the effect of injury and fatigue. Different characters may use distinct movement techniques. Track the terrain, momentum, equipment, and what the character has actually demonstrated.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 249,
+      "insertion_order": 24900,
+      "keys": [
+        "Lightness Skill and Acrobatics",
+        "Lightness",
+        "Skill",
+        "Acrobatics"
+      ],
+      "name": "WWM.249 | Lightness Skill and Acrobatics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.250 | Hidden Weapons and Concealed Tools",
+      "constant": false,
+      "content": "Concealed weapons, darts, needles, traps, and other hidden tools require preparation and skill. Their effectiveness depends on concealment, distance, target awareness, and the item's condition. A hidden weapon is not automatically undetectable. Track who prepared it, how it is carried, and whether the target has reason to search for it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 250,
+      "insertion_order": 25000,
+      "keys": [
+        "Hidden Weapons and Concealed Tools",
+        "Hidden",
+        "Weapons",
+        "Concealed",
+        "Tools"
+      ],
+      "name": "WWM.250 | Hidden Weapons and Concealed Tools",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.251 | Poison, Antidotes and Medical Risk",
+      "constant": false,
+      "content": "Poisons and antidotes depend on substance, dose, delivery, timing, and the target's physiology. A generic antidote does not neutralise every poison. Diagnosis can be difficult when symptoms are delayed or deliberately obscured. Track the source, exposure, symptoms, treatment, and uncertainty. Do not use poison as an instant guaranteed incapacitation without cause.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 251,
+      "insertion_order": 25100,
+      "keys": [
+        "Poison, Antidotes and Medical Risk",
+        "Poison",
+        "Antidotes",
+        "Medical",
+        "Risk"
+      ],
+      "name": "WWM.251 | Poison, Antidotes and Medical Risk",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.252 | Duels, Challenges and Face",
+      "constant": false,
+      "content": "A formal duel may involve witnesses, accepted terms, a location, rules, and social consequences. Refusing a challenge can affect reputation, but circumstances and legitimacy matter. A duel is not always to the death. Track the parties, stakes, rules, and any agreement about weapons or interference.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 252,
+      "insertion_order": 25200,
+      "keys": [
+        "Duels, Challenges and Face",
+        "Duels",
+        "Challenges",
+        "Face"
+      ],
+      "name": "WWM.252 | Duels, Challenges and Face",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.253 | Bounties, Wanted Notices and Reward Claims",
+      "constant": false,
+      "content": "Bounties and wanted notices circulate through officials, sects, and private networks. A notice may be outdated, exaggerated, politically motivated, or issued by a party without legitimate authority. Claiming a reward requires proof and access to the issuer. Track the identity, charge, amount, issuing authority, and whether the target has been correctly identified.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 253,
+      "insertion_order": 25300,
+      "keys": [
+        "Bounties, Wanted Notices and Reward Claims",
+        "Bounties",
+        "Wanted",
+        "Notices",
+        "Reward",
+        "Claims"
+      ],
+      "name": "WWM.253 | Bounties, Wanted Notices and Reward Claims",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.254 | Banditry, Local Defence and Road Security",
+      "constant": false,
+      "content": "Bandit groups vary in size, organisation, motive, and access to weapons. Some are opportunistic criminals; others may be displaced soldiers or political actors. Villages may organise watches or pay protection, but those arrangements can be contested. Track the threat and local response instead of portraying every road encounter as the same ambush.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 254,
+      "insertion_order": 25400,
+      "keys": [
+        "Banditry, Local Defence and Road Security",
+        "Banditry",
+        "Local",
+        "Defence",
+        "Road",
+        "Security"
+      ],
+      "name": "WWM.254 | Banditry, Local Defence and Road Security",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.255 | Five Dynasties and Ten Kingdoms Political Fragmentation",
+      "constant": false,
+      "content": "The historical period is politically fragmented, with changing rulers, regional states, contested borders, and shifting military loyalties. Where the game fictionalises historical figures or events, keep its internal canon distinct from real historical fact. A traveller may know the name of a ruler without understanding local faction politics. Track the date and region before assigning political authority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 255,
+      "insertion_order": 25500,
+      "keys": [
+        "Five Dynasties and Ten Kingdoms Political Fragmentation",
+        "Five",
+        "Dynasties",
+        "Kingdoms",
+        "Political",
+        "Fragmentation"
+      ],
+      "name": "WWM.255 | Five Dynasties and Ten Kingdoms Political Fragmentation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.256 | Later Jin and Khitan Frontier Relations",
+      "constant": false,
+      "content": "Later Jin and Khitan relations shape frontier conflict, occupation, diplomacy, and movement through northern territories. The game's fictionalised events should not be collapsed into a general north-versus-south conflict. Track which forces hold a town, what local residents have experienced, and whether a road is open or militarised.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 256,
+      "insertion_order": 25600,
+      "keys": [
+        "Later Jin and Khitan Frontier Relations",
+        "Later",
+        "Khitan",
+        "Frontier",
+        "Relations"
+      ],
+      "name": "WWM.256 | Later Jin and Khitan Frontier Relations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.257 | Refugees, Displacement and Chosen Kinship",
+      "constant": false,
+      "content": "War and political disorder can displace families and separate children from their households. Communities may adopt, shelter, or employ people outside blood relationships. Chosen family can involve affection and obligation without erasing a person's original identity. Track what the character knows about their origins and what has been deliberately kept private.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 257,
+      "insertion_order": 25700,
+      "keys": [
+        "Refugees, Displacement and Chosen Kinship",
+        "Refugees",
+        "Displacement",
+        "Chosen",
+        "Kinship"
+      ],
+      "name": "WWM.257 | Refugees, Displacement and Chosen Kinship",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.258 | Document Evidence and Conflicting Histories",
+      "constant": false,
+      "content": "Letters, ledgers, memorials, court documents, sect records, and oral histories can conflict. A genuine document may have been copied, translated, or altered. Distinguish direct observation, official record, personal testimony, rumour, and later interpretation. Do not resolve a historical mystery merely because one document uses authoritative language.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 258,
+      "insertion_order": 25800,
+      "keys": [
+        "Document Evidence and Conflicting Histories",
+        "Document",
+        "Evidence",
+        "Conflicting",
+        "Histories"
+      ],
+      "name": "WWM.258 | Document Evidence and Conflicting Histories",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.259 | Regional Dialect and Social Etiquette",
+      "constant": false,
+      "content": "Speech, forms of address, etiquette, and social expectations differ by region and status. A traveller may make mistakes without being deliberately insulting. Language proficiency should be based on background or learning. Track titles and kinship terms carefully; do not make every NPC speak with the same generic courtly voice.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 259,
+      "insertion_order": 25900,
+      "keys": [
+        "Regional Dialect and Social Etiquette",
+        "Regional",
+        "Dialect",
+        "Social",
+        "Etiquette"
+      ],
+      "name": "WWM.259 | Regional Dialect and Social Etiquette",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.260 | Homestead Supply and Retainer Responsibilities",
+      "constant": false,
+      "content": "The homestead's retainers and animal helpers have practical duties involving food, shelter, upkeep, and animal care. They are people and animals with their own needs, not automatic abstract resource generators. Assign tasks, track supplies, and allow time for work. A homestead improvement should have materials, labour, and a plausible construction period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 260,
+      "insertion_order": 26000,
+      "keys": [
+        "Homestead Supply and Retainer Responsibilities",
+        "Homestead",
+        "Supply",
+        "Retainer",
+        "Responsibilities"
+      ],
+      "name": "WWM.260 | Homestead Supply and Retainer Responsibilities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.261 | Companion Animal Welfare and Bond Development",
+      "constant": false,
+      "content": "Companion animals have species-specific needs, temperaments, and stress responses. Bond grows through consistent care and interaction rather than a single menu action alone. Track food, rest, weather exposure, training, health, and trust. A companion may refuse an action or become frightened. Do not treat named companions as automatically unlocked or owned by the wanderer.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 261,
+      "insertion_order": 26100,
+      "keys": [
+        "Companion Animal Welfare and Bond Development",
+        "Companion",
+        "Animal",
+        "Welfare",
+        "Bond",
+        "Development"
+      ],
+      "name": "WWM.261 | Companion Animal Welfare and Bond Development",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.262 | Version Update and Fictional Calendar Separation",
+      "constant": false,
+      "content": "Patch numbers, developer Q&As, seasonal events, and feature releases are publication information, not dates in the fictional Five Dynasties world. Use update snapshots to identify which game areas and mechanics are available in the reference, then keep campaign chronology separate. A later feature does not mean every NPC in an earlier chapter knows about it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 262,
+      "insertion_order": 26200,
+      "keys": [
+        "Version Update and Fictional Calendar Separation",
+        "Version",
+        "Update",
+        "Fictional",
+        "Calendar",
+        "Separation"
+      ],
+      "name": "WWM.262 | Version Update and Fictional Calendar Separation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.263 | Kaifeng City Wards and Neighbourhood Identity",
+      "constant": false,
+      "content": "Kaifeng is a large city whose districts have different social functions, from government and trade to residential streets, workshops, and entertainment. A character's reputation and access may change from one ward to another. Local guards, guilds, and household networks can enforce informal rules alongside official orders. Track where a scene takes place, who controls the immediate area, and how the character entered. Do not treat the whole city as one uniform authority or one continuous marketplace.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 263,
+      "insertion_order": 26300,
+      "keys": [
+        "Kaifeng City Wards and Neighbourhood Identity",
+        "Kaifeng",
+        "City",
+        "Wards",
+        "Neighbourhood",
+        "Identity"
+      ],
+      "name": "WWM.263 | Kaifeng City Wards and Neighbourhood Identity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.264 | Kaifeng Canal Network and Water Transport",
+      "constant": false,
+      "content": "Canals and waterways support the movement of people and goods through parts of Kaifeng. Boats have limited capacity and depend on operators, weather, water levels, and local rules. A canal can shorten a journey while creating choke points and inspection opportunities. Track the departure point, destination, vessel, cargo, and any toll or security checkpoint. A character who knows the main streets may still need a guide to navigate the waterways.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 264,
+      "insertion_order": 26400,
+      "keys": [
+        "Kaifeng Canal Network and Water Transport",
+        "Kaifeng",
+        "Canal",
+        "Network",
+        "Water",
+        "Transport"
+      ],
+      "name": "WWM.264 | Kaifeng Canal Network and Water Transport",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.265 | City Gates, Checkpoints and Curfew",
+      "constant": false,
+      "content": "City gates and checkpoints regulate entry, exit, cargo, and movement during periods of unrest. Security requirements can change with political events, rumours, or an official investigation. Guards may check documents, search goods, or refuse entry. A local connection can help but does not guarantee passage. Track the gate, guard commander, stated reason for travel, and whether the restriction is official or an informal practice.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 265,
+      "insertion_order": 26500,
+      "keys": [
+        "City Gates, Checkpoints and Curfew",
+        "City",
+        "Gates",
+        "Checkpoints",
+        "Curfew"
+      ],
+      "name": "WWM.265 | City Gates, Checkpoints and Curfew",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.266 | Imperial Examination and Scholarly Status",
+      "constant": false,
+      "content": "Civil examinations and scholarly credentials shape access to official work, patronage, and social respect. Passing an examination does not automatically grant high office or control of a military force. Scholars may have special knowledge of texts, law, history, or administration, but their expertise has limits. Track the examination level, the institution that issued the credential, and whether the character holds an appointment or is merely a candidate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 266,
+      "insertion_order": 26600,
+      "keys": [
+        "Imperial Examination and Scholarly Status",
+        "Imperial",
+        "Examination",
+        "Scholarly",
+        "Status"
+      ],
+      "name": "WWM.266 | Imperial Examination and Scholarly Status",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.267 | Local Magistrates and County Jurisdiction",
+      "constant": false,
+      "content": "Local magistrates handle administrative matters, disputes, taxation, public order, and reports to higher authorities. Their practical reach depends on distance, staff, and the stability of the region. A magistrate's written order may not be enforceable outside the local jurisdiction. Track the office, territory, and specific matter under review. Do not treat every official as corrupt or every decree as universally binding.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 267,
+      "insertion_order": 26700,
+      "keys": [
+        "Local Magistrates and County Jurisdiction",
+        "Local",
+        "Magistrates",
+        "County",
+        "Jurisdiction"
+      ],
+      "name": "WWM.267 | Local Magistrates and County Jurisdiction",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.268 | Taxation, Levies and Household Registers",
+      "constant": false,
+      "content": "Household registers, land records, and taxes shape village and city life. Assessments can be affected by harvests, military demands, migration, and local corruption. A household may owe labour or supplies rather than only coin. Track who is assessed, the legal basis, the collector, and whether an appeal or exemption exists. A sudden levy can create conflict even when it is nominally lawful.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 268,
+      "insertion_order": 26800,
+      "keys": [
+        "Taxation, Levies and Household Registers",
+        "Taxation",
+        "Levies",
+        "Household",
+        "Registers"
+      ],
+      "name": "WWM.268 | Taxation, Levies and Household Registers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.269 | River Flooding and Agricultural Risk",
+      "constant": false,
+      "content": "Floods and seasonal water changes affect farms, roads, bridges, and riverside settlements. Communities may build embankments, store grain, or organise labour to protect fields and homes. An emergency can interrupt trade and create disputes over who receives support first. Track the season, water level, warning signs, and whether the local authority has organised a response. Do not treat the weather as a decorative backdrop when livelihoods depend on it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 269,
+      "insertion_order": 26900,
+      "keys": [
+        "River Flooding and Agricultural Risk",
+        "River",
+        "Flooding",
+        "Agricultural",
+        "Risk"
+      ],
+      "name": "WWM.269 | River Flooding and Agricultural Risk",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.270 | Granaries, Food Storage and Emergency Relief",
+      "constant": false,
+      "content": "Granaries and local stores help communities endure shortages, military requisition, or failed harvests. Access may depend on official permission, household status, payment, or charity. Spoilage, pests, transport, and security affect how much food is actually available. Track stock, storage conditions, and who controls distribution. A village with a granary is not automatically secure if the road is blocked or the store is empty.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 270,
+      "insertion_order": 27000,
+      "keys": [
+        "Granaries, Food Storage and Emergency Relief",
+        "Granaries",
+        "Food",
+        "Storage",
+        "Emergency",
+        "Relief"
+      ],
+      "name": "WWM.270 | Granaries, Food Storage and Emergency Relief",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.271 | Courier Networks and Sealed Dispatches",
+      "constant": false,
+      "content": "Couriers carry orders, private letters, commercial records, and military intelligence. A sealed dispatch has a sender, intended recipient, route, and chain of custody. A message may be delayed, intercepted, copied, or forged. Track who entrusted it to the courier and whether the seal remains intact. A character who sees the courier arrive does not automatically know the contents of the dispatch.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 271,
+      "insertion_order": 27100,
+      "keys": [
+        "Courier Networks and Sealed Dispatches",
+        "Courier",
+        "Networks",
+        "Sealed",
+        "Dispatches"
+      ],
+      "name": "WWM.271 | Courier Networks and Sealed Dispatches",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.272 | Town Markets and Price Formation",
+      "constant": false,
+      "content": "Market prices vary with supply, season, quality, transport risk, local demand, and the reputation of the seller. A rare weapon or medicinal ingredient may be expensive because of its provenance or scarcity rather than its combat value. Bargaining is a social interaction, not a guaranteed discount. Track the seller's costs, the buyer's reputation, and whether a quote is a fixed price or a negotiable offer.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 272,
+      "insertion_order": 27200,
+      "keys": [
+        "Town Markets and Price Formation",
+        "Town",
+        "Markets",
+        "Price",
+        "Formation"
+      ],
+      "name": "WWM.272 | Town Markets and Price Formation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.273 | Innkeepers and Traveller Records",
+      "constant": false,
+      "content": "Inns provide lodging, meals, stables, message handling, and local information. They may keep ledgers or recognise regular travellers. An innkeeper can pass on a rumour without knowing whether it is true. Privacy depends on the inn's layout, staff, and who is paying attention. Track the room, payment, companions, and whether a guest has been noticed by local authorities or criminal groups.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 273,
+      "insertion_order": 27300,
+      "keys": [
+        "Innkeepers and Traveller Records",
+        "Innkeepers",
+        "Traveller",
+        "Records"
+      ],
+      "name": "WWM.273 | Innkeepers and Traveller Records",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.274 | Household Servants and Domestic Hierarchy",
+      "constant": false,
+      "content": "Large households may include stewards, cooks, guards, cleaners, tutors, stable hands, and other staff. Their positions involve trust, wages, duties, and personal relationships. A servant may know the household's daily routines without being informed of the master's private plans. Track the individual role, who gives instructions, and whether the character has authority to enter restricted rooms or handle valuable property.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 274,
+      "insertion_order": 27400,
+      "keys": [
+        "Household Servants and Domestic Hierarchy",
+        "Household",
+        "Servants",
+        "Domestic",
+        "Hierarchy"
+      ],
+      "name": "WWM.274 | Household Servants and Domestic Hierarchy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.275 | Lineage Records and Adopted Family",
+      "constant": false,
+      "content": "Family identity may be recorded through birth, adoption, marriage, guardianship, or a household's own register. Social recognition can differ from biological relationship. A lost child may have more than one credible history, and a document may be incomplete or altered. Track who raised the character, what evidence exists, and what the character believes about their origins. Do not resolve a family mystery from appearance alone.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 275,
+      "insertion_order": 27500,
+      "keys": [
+        "Lineage Records and Adopted Family",
+        "Lineage",
+        "Records",
+        "Adopted",
+        "Family"
+      ],
+      "name": "WWM.275 | Lineage Records and Adopted Family",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.276 | Sect Registration and Entry Requirements",
+      "constant": false,
+      "content": "A martial sect may require an introduction, an examination, a sponsor, a probationary period, or a demonstrated commitment before accepting a new disciple. Entry can involve an oath and obligations to the master or senior members. Knowing a sect's techniques does not prove formal membership. Track who accepted the character, what rank or status was granted, and which duties or restrictions followed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 276,
+      "insertion_order": 27600,
+      "keys": [
+        "Sect Registration and Entry Requirements",
+        "Sect",
+        "Registration",
+        "Entry",
+        "Requirements"
+      ],
+      "name": "WWM.276 | Sect Registration and Entry Requirements",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.277 | Sect Elders and Internal Disputes",
+      "constant": false,
+      "content": "Sect elders may oversee training, discipline, succession, records, and relations with other groups. Their authority can be challenged by a master, a senior disciple, or an external patron. Internal disputes may concern leadership, resources, technique transmission, or political alliances. Track who holds a recognised office, whether a meeting is formal, and which members support each side.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 277,
+      "insertion_order": 27700,
+      "keys": [
+        "Sect Elders and Internal Disputes",
+        "Sect",
+        "Elders",
+        "Internal",
+        "Disputes"
+      ],
+      "name": "WWM.277 | Sect Elders and Internal Disputes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.278 | Martial Alliance Councils and Shared Operations",
+      "constant": false,
+      "content": "Martial alliances can coordinate security, investigate threats, or respond to a conflict affecting several sects. Their agreements may be temporary and depend on the trust of each participant. A council decision does not guarantee every member will obey. Track which sects attended, who signed or spoke for them, and whether the alliance has a defined objective or command structure.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 278,
+      "insertion_order": 27800,
+      "keys": [
+        "Martial Alliance Councils and Shared Operations",
+        "Martial",
+        "Alliance",
+        "Councils",
+        "Shared",
+        "Operations"
+      ],
+      "name": "WWM.278 | Martial Alliance Councils and Shared Operations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.279 | Master-Disciple Oaths and Personal Obligation",
+      "constant": false,
+      "content": "A master-disciple relationship may involve formal vows, training responsibilities, loyalty, and restrictions on passing techniques to outsiders. Different lineages interpret these duties differently. A student can respect a master without agreeing with every decision. Track the oath, the teacher's actual authority, and whether the disciple has been released, expelled, or recognised as an independent practitioner.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 279,
+      "insertion_order": 27900,
+      "keys": [
+        "Master-Disciple Oaths and Personal Obligation",
+        "Master-Disciple",
+        "Oaths",
+        "Personal",
+        "Obligation"
+      ],
+      "name": "WWM.279 | Master-Disciple Oaths and Personal Obligation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.280 | Secret Manuals, Copies and Authenticity",
+      "constant": false,
+      "content": "Martial manuals can be original texts, copies, annotated versions, fragments, or deliberate forgeries. A name on a scroll does not prove the contents are authentic. Understanding a manual may require literacy, context, training, and access to a teacher who can explain its meaning. Track the manuscript's provenance, condition, language, and who has compared it with a trusted source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 280,
+      "insertion_order": 28000,
+      "keys": [
+        "Secret Manuals, Copies and Authenticity",
+        "Secret",
+        "Manuals",
+        "Copies",
+        "Authenticity"
+      ],
+      "name": "WWM.280 | Secret Manuals, Copies and Authenticity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.281 | Internal Energy Cultivation and Recovery",
+      "constant": false,
+      "content": "Internal energy cultivation depends on breathing, posture, attention, conditioning, and the practitioner's level of training. A short exercise cannot replace months of practice or heal every injury. Some traditions describe dangerous methods that can damage the practitioner if performed incorrectly. Track the technique, duration, instructor, and the character's physical state before and after training.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 281,
+      "insertion_order": 28100,
+      "keys": [
+        "Internal Energy Cultivation and Recovery",
+        "Internal",
+        "Energy",
+        "Cultivation",
+        "Recovery"
+      ],
+      "name": "WWM.281 | Internal Energy Cultivation and Recovery",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.282 | Meridians and Acupoint Traditions",
+      "constant": false,
+      "content": "Meridian and acupoint concepts are part of the setting's martial and medical vocabulary. Their use varies between practitioners and traditions. A character may know a pressure-point technique without understanding a physician's full diagnostic system. Treat claims about blocked energy or internal injury as evidence-based within the fiction, not as a universal explanation for every illness. Track the method and who has the expertise to apply it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 282,
+      "insertion_order": 28200,
+      "keys": [
+        "Meridians and Acupoint Traditions",
+        "Meridians",
+        "Acupoint",
+        "Traditions"
+      ],
+      "name": "WWM.282 | Meridians and Acupoint Traditions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.283 | Sword Schools and Blade Maintenance",
+      "constant": false,
+      "content": "Sword styles differ in grip, stance, range, tempo, and the principles used to create openings. A sword's weight, balance, edge, and condition affect how a technique performs. Blades require sharpening, cleaning, and repair. Track the weapon's maker and material, the wielder's actual training, and whether the style is suitable for the terrain or opponent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 283,
+      "insertion_order": 28300,
+      "keys": [
+        "Sword Schools and Blade Maintenance",
+        "Sword",
+        "Schools",
+        "Blade",
+        "Maintenance"
+      ],
+      "name": "WWM.283 | Sword Schools and Blade Maintenance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.284 | Spear and Long-Weapon Formations",
+      "constant": false,
+      "content": "Spears and other long weapons can control distance and work well in formations or narrow approaches. Their use depends on space, footwork, leverage, and the ability to keep the weapon clear of obstacles. A long weapon may be difficult to use indoors or from horseback. Track the weapon's length, the wielder's training, and whether allies are close enough to obstruct its movement.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 284,
+      "insertion_order": 28400,
+      "keys": [
+        "Spear and Long-Weapon Formations",
+        "Spear",
+        "Long-Weapon",
+        "Formations"
+      ],
+      "name": "WWM.284 | Spear and Long-Weapon Formations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.285 | Fan, Umbrella and Concealed Weapon Traditions",
+      "constant": false,
+      "content": "Fans and umbrellas may serve as practical objects, concealed weapons, or tools for specialised martial techniques. Their use depends on construction, balance, concealment, and the practitioner's training. A decorative object is not automatically a weapon. Track whether the item has been reinforced or modified and whether its mechanism is known to the character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 285,
+      "insertion_order": 28500,
+      "keys": [
+        "Fan, Umbrella and Concealed Weapon Traditions",
+        "Umbrella",
+        "Concealed",
+        "Weapon",
+        "Traditions"
+      ],
+      "name": "WWM.285 | Fan, Umbrella and Concealed Weapon Traditions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.286 | Rope Dart, Chain and Flexible Weapons",
+      "constant": false,
+      "content": "Flexible weapons such as rope darts and chains require timing, distance, and control to avoid striking the user or nearby allies. They can create unusual attack angles but are vulnerable to entanglement and confined spaces. Training must include recovery and restraint, not only attack. Track the weapon's length, material, and the amount of room available.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 286,
+      "insertion_order": 28600,
+      "keys": [
+        "Rope Dart, Chain and Flexible Weapons",
+        "Rope",
+        "Dart",
+        "Chain",
+        "Flexible",
+        "Weapons"
+      ],
+      "name": "WWM.286 | Rope Dart, Chain and Flexible Weapons",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.287 | Armour, Padding and Civilian Dress",
+      "constant": false,
+      "content": "Clothing and armour reflect climate, status, profession, and practical needs. Protective layers may reduce injury but can restrict movement, increase heat, or make stealth difficult. Civilian dress can signal wealth or affiliation without proving formal rank. Track the garment's material, condition, and whether it is suitable for the current weather and activity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 287,
+      "insertion_order": 28700,
+      "keys": [
+        "Armour, Padding and Civilian Dress",
+        "Armour",
+        "Padding",
+        "Civilian",
+        "Dress"
+      ],
+      "name": "WWM.287 | Armour, Padding and Civilian Dress",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.288 | Martial Medical Treatment and Internal Injury",
+      "constant": false,
+      "content": "Martial injuries may involve cuts, fractures, bruising, internal bleeding, poison, or harm described through internal-energy traditions. A healer must diagnose the actual condition before choosing treatment. Pressure-point lore does not make every practitioner a physician. Track symptoms, examination, medicine, rest, and whether the patient can safely resume training.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 288,
+      "insertion_order": 28800,
+      "keys": [
+        "Martial Medical Treatment and Internal Injury",
+        "Martial",
+        "Medical",
+        "Treatment",
+        "Internal",
+        "Injury"
+      ],
+      "name": "WWM.288 | Martial Medical Treatment and Internal Injury",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.289 | Poison Procurement and Evidence",
+      "constant": false,
+      "content": "Poisons may come from plants, animals, minerals, or crafted mixtures, and their effects depend on dose and delivery. A symptom alone may not identify the substance. Procurement can involve legal restrictions and dangerous handling. Track the source, amount, carrier, onset, and available antidote evidence. A poisoned person may still be able to act for a time, and treatment may fail if the substance is unknown.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 289,
+      "insertion_order": 28900,
+      "keys": [
+        "Poison Procurement and Evidence",
+        "Poison",
+        "Procurement",
+        "Evidence"
+      ],
+      "name": "WWM.289 | Poison Procurement and Evidence",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.290 | Warranted Search and Private Residence",
+      "constant": false,
+      "content": "An official search of a home, inn room, workshop, or sect compound may require a warrant or the consent of the occupant, depending on local authority and the political period. A private retainer or guard may resist entry. Evidence can be damaged or removed during a search. Track who authorised the entry, the stated suspicion, and what was actually found.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 290,
+      "insertion_order": 29000,
+      "keys": [
+        "Warranted Search and Private Residence",
+        "Warranted",
+        "Search",
+        "Private",
+        "Residence"
+      ],
+      "name": "WWM.290 | Warranted Search and Private Residence",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.291 | Witness Testimony and Local Reputation",
+      "constant": false,
+      "content": "Witnesses describe events through their own perspective, memory, and interests. An injured merchant may remember the attack but not the assailant's face; a guard may know the official account but not the private motive. Reputation affects whose testimony is believed. Track the witness, time since the event, opportunity to observe, and any relationship to the parties involved.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 291,
+      "insertion_order": 29100,
+      "keys": [
+        "Witness Testimony and Local Reputation",
+        "Witness",
+        "Testimony",
+        "Local",
+        "Reputation"
+      ],
+      "name": "WWM.291 | Witness Testimony and Local Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.292 | Public Notice Boards and Official Proclamations",
+      "constant": false,
+      "content": "Notice boards display bounties, orders, warnings, recruitment calls, and public announcements. A notice may be outdated, forged, politically motivated, or issued by an authority with limited jurisdiction. Track the issuer, date, seal, and whether the notice has been withdrawn. A character who reads an announcement may know its content but not the private reason behind it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 292,
+      "insertion_order": 29200,
+      "keys": [
+        "Public Notice Boards and Official Proclamations",
+        "Public",
+        "Notice",
+        "Boards",
+        "Official",
+        "Proclamations"
+      ],
+      "name": "WWM.292 | Public Notice Boards and Official Proclamations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.293 | Bandit Strongholds and Local Protection Rackets",
+      "constant": false,
+      "content": "Bandit groups may operate from camps, abandoned forts, mountain passes, or concealed settlements. Their structure can range from a small opportunistic gang to a group with supply networks and political protection. A village may pay them for temporary safety while remaining under threat. Track leadership, numbers, supplies, access routes, and whether the group is supported by a powerful patron.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 293,
+      "insertion_order": 29300,
+      "keys": [
+        "Bandit Strongholds and Local Protection Rackets",
+        "Bandit",
+        "Strongholds",
+        "Local",
+        "Protection",
+        "Rackets"
+      ],
+      "name": "WWM.293 | Bandit Strongholds and Local Protection Rackets",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.294 | Military Garrisons and Regional Command",
+      "constant": false,
+      "content": "A garrison's practical authority depends on the territory assigned to it, its commander, available troops, and communication with higher officials. Local soldiers may be unable to respond to a distant crisis. A change of ruler can create uncertainty about which orders remain valid. Track the chain of command and the actual soldiers available, rather than treating an entire regional army as immediately deployable.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 294,
+      "insertion_order": 29400,
+      "keys": [
+        "Military Garrisons and Regional Command",
+        "Military",
+        "Garrisons",
+        "Regional",
+        "Command"
+      ],
+      "name": "WWM.294 | Military Garrisons and Regional Command",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.295 | Prisoner Transfer and Custody Records",
+      "constant": false,
+      "content": "The transfer of a prisoner requires an escort, records, destination, and a person responsible for accepting custody. A prisoner can be moved for trial, interrogation, exchange, or security reasons. A missing record may enable escape or unlawful detention. Track the legal basis, route, restraints, and chain of responsibility. A captured martial artist is not automatically unable to escape or resist.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 295,
+      "insertion_order": 29500,
+      "keys": [
+        "Prisoner Transfer and Custody Records",
+        "Prisoner",
+        "Transfer",
+        "Custody",
+        "Records"
+      ],
+      "name": "WWM.295 | Prisoner Transfer and Custody Records",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.296 | Festival Security and Temporary Authority",
+      "constant": false,
+      "content": "Large festivals create temporary crowds, markets, performances, and security demands. Local authorities may establish restricted areas or special duties for guards. A festival organiser does not automatically have police powers. Track the event's sponsor, the security plan, and how crowds affect travel and visibility. A public celebration may conceal a private meeting or create an opportunity for theft or violence.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 296,
+      "insertion_order": 29600,
+      "keys": [
+        "Festival Security and Temporary Authority",
+        "Festival",
+        "Security",
+        "Temporary",
+        "Authority"
+      ],
+      "name": "WWM.296 | Festival Security and Temporary Authority",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.297 | Marriage Alliances and Household Politics",
+      "constant": false,
+      "content": "Marriage can create ties between families, sects, merchants, and officials. An alliance may involve dowry, inheritance, residence, and political obligations. Consent and personal wishes can conflict with the interests of household leaders. Track the parties, the terms of any agreement, and whether it has legal or social recognition. A rumour of engagement is not proof that a marriage has been arranged.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 297,
+      "insertion_order": 29700,
+      "keys": [
+        "Marriage Alliances and Household Politics",
+        "Marriage",
+        "Alliances",
+        "Household",
+        "Politics"
+      ],
+      "name": "WWM.297 | Marriage Alliances and Household Politics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.298 | Disputed Inheritance and Property Claims",
+      "constant": false,
+      "content": "Property and titles may be claimed through family records, purchase documents, official grants, sect custom, or force. A missing heirloom or altered contract can create long-running disputes. The person holding an object is not necessarily its rightful owner. Track the chain of custody, witnesses, and applicable local custom. Resolving a dispute may require an authority or mediation rather than a duel.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 298,
+      "insertion_order": 29800,
+      "keys": [
+        "Disputed Inheritance and Property Claims",
+        "Disputed",
+        "Inheritance",
+        "Property",
+        "Claims"
+      ],
+      "name": "WWM.298 | Disputed Inheritance and Property Claims",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.299 | Regional Dialects and Oral Interpretation",
+      "constant": false,
+      "content": "A traveller may understand common speech while missing a regional idiom, occupational term, or ritual phrase. Interpreters can be valuable but may have their own loyalties. Oral traditions can preserve local history but also change through retelling. Track language competence, translator, and whether the statement is literal or idiomatic. Do not make every character speak the same dialect or understand every text.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 299,
+      "insertion_order": 29900,
+      "keys": [
+        "Regional Dialects and Oral Interpretation",
+        "Regional",
+        "Dialects",
+        "Oral",
+        "Interpretation"
+      ],
+      "name": "WWM.299 | Regional Dialects and Oral Interpretation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.300 | Mountain Passes and Weather Exposure",
+      "constant": false,
+      "content": "Mountain routes can be blocked by snow, rain, landslides, or military patrols. Altitude and poor footing affect travel speed and injury risk. A shortcut may be known only to local hunters or couriers. Track the season, equipment, route condition, and whether a guide has recent experience. A martial artist's agility does not remove all environmental hazards.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 300,
+      "insertion_order": 30000,
+      "keys": [
+        "Mountain Passes and Weather Exposure",
+        "Mountain",
+        "Passes",
+        "Weather",
+        "Exposure"
+      ],
+      "name": "WWM.300 | Mountain Passes and Weather Exposure",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.301 | Cave Systems and Underground Navigation",
+      "constant": false,
+      "content": "Caves may contain water, unstable rock, narrow passages, hidden chambers, and limited air circulation. A torch does not reveal the whole route, and sound can travel unpredictably. Some caves may be used for storage or concealment. Track light, map, rope, companions, and the exit route. Do not assume a character can navigate a cave simply because they entered it once.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 301,
+      "insertion_order": 30100,
+      "keys": [
+        "Cave Systems and Underground Navigation",
+        "Cave",
+        "Systems",
+        "Underground",
+        "Navigation"
+      ],
+      "name": "WWM.301 | Cave Systems and Underground Navigation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.302 | Wildlife, Livestock and Working Animals",
+      "constant": false,
+      "content": "Animals in the region serve different roles: food production, transport, hunting, guarding, or companionship. Their behaviour depends on training, temperament, health, and environment. A horse may be frightened by a battle, while livestock may be lost during a flood or raid. Track feed, rest, tack, and the handler's skill. Animals should not behave as simple inventory items.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 302,
+      "insertion_order": 30200,
+      "keys": [
+        "Wildlife, Livestock and Working Animals",
+        "Wildlife",
+        "Livestock",
+        "Working",
+        "Animals"
+      ],
+      "name": "WWM.302 | Wildlife, Livestock and Working Animals",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.303 | Medical Supplies and Apothecary Trade",
+      "constant": false,
+      "content": "Apothecaries prepare medicines from herbs, animal products, minerals, and processed compounds. Availability and quality vary with region and supply. A medicine may treat symptoms without curing the underlying cause. Track ingredients, dosage, storage, expiry, and the practitioner's training. A rare remedy may require an introduction or a specific recipe rather than a simple purchase.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 303,
+      "insertion_order": 30300,
+      "keys": [
+        "Medical Supplies and Apothecary Trade",
+        "Medical",
+        "Supplies",
+        "Apothecary",
+        "Trade"
+      ],
+      "name": "WWM.303 | Medical Supplies and Apothecary Trade",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.304 | Archives, Genealogy and Local History",
+      "constant": false,
+      "content": "Local archives may preserve family registers, tax rolls, sect records, maps, and official proclamations. Their completeness depends on war, fire, corruption, and the institution's resources. A copy can omit inconvenient information. Track the archive, access permission, document age, and whether it is an original or later transcription. A character should not know a hidden history until evidence has been found or disclosed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 304,
+      "insertion_order": 30400,
+      "keys": [
+        "Archives, Genealogy and Local History",
+        "Archives",
+        "Genealogy",
+        "Local",
+        "History"
+      ],
+      "name": "WWM.304 | Archives, Genealogy and Local History",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.305 | Jianghu Travel and Regional Reputation",
+      "constant": false,
+      "content": "A wanderer's reputation travels through sect disciples, merchants, inns, couriers, and local officials. Reports may exaggerate a fight or attribute a deed to the wrong person. A name recognised in one region may be unknown elsewhere. Track the date, source, audience, and reliability of each report. Reputation changes opportunities but does not automatically create friendship, authority, or fear in every town.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 305,
+      "insertion_order": 30500,
+      "keys": [
+        "Jianghu Travel and Regional Reputation",
+        "Jianghu",
+        "Travel",
+        "Regional",
+        "Reputation"
+      ],
+      "name": "WWM.305 | Jianghu Travel and Regional Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.306 | Version and Campaign Progression Boundary",
+      "constant": false,
+      "content": "The game may add new regions, quests, martial arts, characters, and systems over time. Such additions are publication changes, not necessarily events that have occurred in the active campaign. Track the reference version and the character's actual progress through the story. A new area may be available in the game client while remaining unknown to an in-world character who has never travelled there.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 306,
+      "insertion_order": 30600,
+      "keys": [
+        "Version and Campaign Progression Boundary",
+        "Version",
+        "Campaign",
+        "Progression",
+        "Boundary"
+      ],
+      "name": "WWM.306 | Version and Campaign Progression Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "world-reference",
+        "jianghu",
+        "setting"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.307 | The Wanderer's Identity and Public Reputation",
+      "constant": false,
+      "content": "A wanderer moves through the world with a personal history, a chosen name, and a reputation that may differ between regions. People may know a deed without knowing the person who performed it. A disguise can conceal appearance but not necessarily voice, habits, or social ties. Track the identity used in each encounter, the witnesses to prior deeds, and whether a rumour has reached the current settlement. Do not treat the protagonist's reputation as universally known.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 307,
+      "insertion_order": 30700,
+      "keys": [
+        "The Wanderer's Identity and Public Reputation",
+        "Wanderer's",
+        "Identity",
+        "Public",
+        "Reputation"
+      ],
+      "name": "WWM.307 | The Wanderer's Identity and Public Reputation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.308 | Jianghu: Social World and Informal Authority",
+      "constant": false,
+      "content": "The Jianghu is a social world of martial artists, sects, wandering practitioners, patrons, merchants, and people caught between them. Its authority is often negotiated through reputation, obligation, skill, and personal relationships rather than a single government. A respected master may have influence in one region and none in another. Track local custom, the parties involved, and whether an agreement is formal or based on face and trust.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 308,
+      "insertion_order": 30800,
+      "keys": [
+        "Jianghu: Social World and Informal Authority",
+        "Jianghu",
+        "Social",
+        "World",
+        "Informal",
+        "Authority"
+      ],
+      "name": "WWM.308 | Jianghu: Social World and Informal Authority",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.309 | Wulin: Martial Reputation and Public Judgement",
+      "constant": false,
+      "content": "Wulin refers to the martial community and the standards by which practitioners evaluate conduct, skill, and honour. Reputation may be shaped by duels, sect affiliation, public service, betrayal, or rumours. There is no single judge who controls all martial opinion. Track who is making the judgement, what evidence they rely on, and whether a character values or rejects that community's expectations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 309,
+      "insertion_order": 30900,
+      "keys": [
+        "Wulin: Martial Reputation and Public Judgement",
+        "Wulin",
+        "Martial",
+        "Reputation",
+        "Public",
+        "Judgement"
+      ],
+      "name": "WWM.309 | Wulin: Martial Reputation and Public Judgement",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.310 | Wanderer Lodging and Temporary Household Ties",
+      "constant": false,
+      "content": "A wanderer may stay at inns, temples, private homes, sect guest quarters, or roadside shelters. Each arrangement has different expectations around payment, privacy, work, and conduct. Hospitality may create an obligation to repay kindness or respect house rules. Track the host, duration, room, payment, and whether the wanderer has become a trusted guest or remains a stranger.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 310,
+      "insertion_order": 31000,
+      "keys": [
+        "Wanderer Lodging and Temporary Household Ties",
+        "Wanderer",
+        "Lodging",
+        "Temporary",
+        "Household",
+        "Ties"
+      ],
+      "name": "WWM.310 | Wanderer Lodging and Temporary Household Ties",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.311 | Travelling Companions and Shared Provisions",
+      "constant": false,
+      "content": "A travelling group must manage food, water, money, mounts, shelter, and the different needs of its members. A companion may have an independent purpose or refuse a route they consider too dangerous. Group travel changes pace and visibility. Track the party roster, supplies, injuries, and who is responsible for each task. Do not assume every companion remains present after a disagreement or separation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 311,
+      "insertion_order": 31100,
+      "keys": [
+        "Travelling Companions and Shared Provisions",
+        "Travelling",
+        "Companions",
+        "Shared",
+        "Provisions"
+      ],
+      "name": "WWM.311 | Travelling Companions and Shared Provisions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.312 | Mountaintop Training and Exposure Risk",
+      "constant": false,
+      "content": "Training at high elevations can provide isolation and difficult conditions but also introduces cold, wind, steep terrain, and limited supplies. A practitioner may improve balance or endurance through sustained practice, but a dramatic location does not grant instant mastery. Track the training method, duration, instructor, and the character's physical condition. A failed climb or exposure event can have consequences beyond lost progress.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 312,
+      "insertion_order": 31200,
+      "keys": [
+        "Mountaintop Training and Exposure Risk",
+        "Mountaintop",
+        "Training",
+        "Exposure",
+        "Risk"
+      ],
+      "name": "WWM.312 | Mountaintop Training and Exposure Risk",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.313 | Meditation, Breath Control and Martial Focus",
+      "constant": false,
+      "content": "Meditation and breath control support concentration, recovery, and internal discipline in many martial traditions. Different schools may attach different meanings and methods to the practice. Meditation is not an instant cure for poisoning, injury, or emotional distress. Track the practitioner's training, duration, and environment. A character can be interrupted, distracted, or unable to benefit when in severe pain.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 313,
+      "insertion_order": 31300,
+      "keys": [
+        "Meditation, Breath Control and Martial Focus",
+        "Meditation",
+        "Breath",
+        "Control",
+        "Martial",
+        "Focus"
+      ],
+      "name": "WWM.313 | Meditation, Breath Control and Martial Focus",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.314 | Internal Energy Disturbance and Recovery",
+      "constant": false,
+      "content": "An internal-energy disturbance may result from overexertion, a technique clash, poison, or an opponent's attack. Its symptoms and treatment depend on the source and the practitioner's knowledge. A healer should not identify the cause from a vague complaint alone. Track the observed signs, diagnosis, treatment, and time needed to recover. Do not use a generic energy imbalance to explain every illness.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 314,
+      "insertion_order": 31400,
+      "keys": [
+        "Internal Energy Disturbance and Recovery",
+        "Internal",
+        "Energy",
+        "Disturbance",
+        "Recovery"
+      ],
+      "name": "WWM.314 | Internal Energy Disturbance and Recovery",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.315 | Martial Technique Transmission and Secrecy",
+      "constant": false,
+      "content": "A master may teach a technique through demonstration, text, oral instruction, or repeated correction. Some schools restrict transmission to disciples or impose conditions on its use. A student who witnesses a move once does not automatically understand its timing or internal principles. Track the lesson, instructor, practice time, and whether the student has permission to teach it onward.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 315,
+      "insertion_order": 31500,
+      "keys": [
+        "Martial Technique Transmission and Secrecy",
+        "Martial",
+        "Technique",
+        "Transmission",
+        "Secrecy"
+      ],
+      "name": "WWM.315 | Martial Technique Transmission and Secrecy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.316 | Public Duel Etiquette and Referee Practice",
+      "constant": false,
+      "content": "A public duel may use agreed weapons, a marked space, witnesses, and a referee or mediator. The social meaning of victory can depend on whether the terms were honoured. A duel may end through surrender, injury, ring-out, or a negotiated result rather than death. Track the terms, witnesses, and accepted end condition. A person who wins by violating the agreement may lose reputation despite winning the exchange.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 316,
+      "insertion_order": 31600,
+      "keys": [
+        "Public Duel Etiquette and Referee Practice",
+        "Public",
+        "Duel",
+        "Etiquette",
+        "Referee",
+        "Practice"
+      ],
+      "name": "WWM.316 | Public Duel Etiquette and Referee Practice",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.317 | Private Challenges and Matters of Face",
+      "constant": false,
+      "content": "A private challenge can arise from an insult, debt, family dispute, or sect rivalry. The challenged person may accept, refuse, negotiate, or seek a mediator. A refusal may carry social consequences but does not automatically prove cowardice. Track what was said, who witnessed it, and whether both sides understood the same terms. A challenge should not become a lethal fight unless the stakes and conduct justify it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 317,
+      "insertion_order": 31700,
+      "keys": [
+        "Private Challenges and Matters of Face",
+        "Private",
+        "Challenges",
+        "Matters",
+        "Face"
+      ],
+      "name": "WWM.317 | Private Challenges and Matters of Face",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.318 | Sect Guest Rights and Safe Conduct",
+      "constant": false,
+      "content": "A sect may grant guest status to a visitor, allowing access to certain rooms, meals, training spaces, or meetings. Guest rights are limited and may be revoked if the visitor violates custom. A guest is not automatically a disciple or ally. Track who extended the invitation, what was promised, and whether the visitor has permission to carry weapons or inspect records.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 318,
+      "insertion_order": 31800,
+      "keys": [
+        "Sect Guest Rights and Safe Conduct",
+        "Sect",
+        "Guest",
+        "Rights",
+        "Safe",
+        "Conduct"
+      ],
+      "name": "WWM.318 | Sect Guest Rights and Safe Conduct",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.319 | Sect Rivalries and Inter-Sect Diplomacy",
+      "constant": false,
+      "content": "Rival sects may compete over territory, teachings, reputation, students, or political patrons. Rivalry does not mean every member is hostile; personal friendships and temporary alliances can cross sect lines. Track the history of the dispute and the individuals involved. A peace agreement may cover one issue while leaving other grievances unresolved.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 319,
+      "insertion_order": 31900,
+      "keys": [
+        "Sect Rivalries and Inter-Sect Diplomacy",
+        "Sect",
+        "Rivalries",
+        "Inter-Sect",
+        "Diplomacy"
+      ],
+      "name": "WWM.319 | Sect Rivalries and Inter-Sect Diplomacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.320 | Martial Alliance Treaties and Enforcement",
+      "constant": false,
+      "content": "A martial alliance may set rules for cooperation, territory, mutual defence, or the handling of a threat. Agreements require named participants and a mechanism for resolving disputes. A signature does not ensure every disciple obeys. Track the exact terms, signatories, duration, and any breach. A later leader may question an agreement made by a predecessor.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 320,
+      "insertion_order": 32000,
+      "keys": [
+        "Martial Alliance Treaties and Enforcement",
+        "Martial",
+        "Alliance",
+        "Treaties",
+        "Enforcement"
+      ],
+      "name": "WWM.320 | Martial Alliance Treaties and Enforcement",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.321 | Disciples, Seniority and Training Responsibilities",
+      "constant": false,
+      "content": "A sect's internal hierarchy can include masters, elders, senior disciples, junior disciples, and household staff. Seniority may create duties to teach, protect, or discipline younger members. It does not always reflect combat strength. Track the formal title, who granted it, and the tasks attached. A character may be skilled but still lack authority to issue orders to another disciple.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 321,
+      "insertion_order": 32100,
+      "keys": [
+        "Disciples, Seniority and Training Responsibilities",
+        "Disciples",
+        "Seniority",
+        "Training",
+        "Responsibilities"
+      ],
+      "name": "WWM.321 | Disciples, Seniority and Training Responsibilities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.322 | Sect Expulsion, Departure and Return",
+      "constant": false,
+      "content": "A practitioner may leave or be expelled from a sect for personal reasons, misconduct, political disagreement, or a breach of oath. Departure can affect access to techniques, property, and relationships. A former disciple may still have friends or obligations inside the school. Track the formal status, reason for departure, and whether the sect has accepted a return or reconciliation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 322,
+      "insertion_order": 32200,
+      "keys": [
+        "Sect Expulsion, Departure and Return",
+        "Sect",
+        "Expulsion",
+        "Departure",
+        "Return"
+      ],
+      "name": "WWM.322 | Sect Expulsion, Departure and Return",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.323 | Martial Lineage Disputes and Competing Masters",
+      "constant": false,
+      "content": "Two masters may claim to preserve the same tradition while teaching different methods or interpretations. Lineage can be established through documents, witnesses, or recognition by a senior teacher, but claims can be contested. Track who taught the technique, what version is practised, and whether the dispute concerns authenticity, authority, or personal rivalry.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 323,
+      "insertion_order": 32300,
+      "keys": [
+        "Martial Lineage Disputes and Competing Masters",
+        "Martial",
+        "Lineage",
+        "Disputes",
+        "Competing",
+        "Masters"
+      ],
+      "name": "WWM.323 | Martial Lineage Disputes and Competing Masters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.324 | Technique Names and Regional Variants",
+      "constant": false,
+      "content": "A technique may have different names or variations across regions and lineages. Shared terminology does not prove that two practitioners use identical methods. Compare the stance, timing, effect, and training history before identifying a technique. Track the source of the name and whether the character has seen the move performed. Do not grant a counter based solely on hearing the technique's title.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 324,
+      "insertion_order": 32400,
+      "keys": [
+        "Technique Names and Regional Variants",
+        "Technique",
+        "Names",
+        "Regional",
+        "Variants"
+      ],
+      "name": "WWM.324 | Technique Names and Regional Variants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.325 | Combat Fatigue and Weapon Handling",
+      "constant": false,
+      "content": "A fight can exhaust the arms, legs, grip, breathing, and attention of a practitioner. Weapon handling becomes less reliable when the body is injured or fatigued. A martial artist may still be dangerous while tired, but their options narrow. Track stamina, weapon condition, pain, and the time available to rest. Do not allow consecutive duels to have no cumulative effect.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 325,
+      "insertion_order": 32500,
+      "keys": [
+        "Combat Fatigue and Weapon Handling",
+        "Combat",
+        "Fatigue",
+        "Weapon",
+        "Handling"
+      ],
+      "name": "WWM.325 | Combat Fatigue and Weapon Handling",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.326 | Crowd Combat and Bystander Safety",
+      "constant": false,
+      "content": "A crowded street changes the way martial techniques can be used. Wide swings, thrown weapons, and rapid movement can injure bystanders or damage shops and homes. A practitioner may choose to withdraw, move the fight, or limit force. Track exits, civilians, fragile structures, and the consequences of collateral damage. Winning a fight in public can create legal and reputational costs.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 326,
+      "insertion_order": 32600,
+      "keys": [
+        "Crowd Combat and Bystander Safety",
+        "Crowd",
+        "Combat",
+        "Bystander",
+        "Safety"
+      ],
+      "name": "WWM.326 | Crowd Combat and Bystander Safety",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.327 | Ambush Recognition and Counter-Scouting",
+      "constant": false,
+      "content": "An ambush may be prepared through false travellers, concealed archers, blocked paths, staged arguments, or altered messages. Signs can include unusual silence, disturbed ground, poor timing, or a mismatch between the story and local knowledge. A character may notice one clue without identifying the full plan. Track the evidence and whether the party has time to change route or prepare.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 327,
+      "insertion_order": 32700,
+      "keys": [
+        "Ambush Recognition and Counter-Scouting",
+        "Ambush",
+        "Recognition",
+        "Counter-Scouting"
+      ],
+      "name": "WWM.327 | Ambush Recognition and Counter-Scouting",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.328 | Bodyguards and Household Security",
+      "constant": false,
+      "content": "A wealthy household or official may employ guards, escorts, gatekeepers, and informants. Their competence depends on training, pay, equipment, and the seriousness of the threat. A bodyguard may prioritise the protected person's safety over the client's instructions. Track the number of guards, their positions, signals, and whether they have been briefed on a specific danger.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 328,
+      "insertion_order": 32800,
+      "keys": [
+        "Bodyguards and Household Security",
+        "Bodyguards",
+        "Household",
+        "Security"
+      ],
+      "name": "WWM.328 | Bodyguards and Household Security",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.329 | Secret Passages and Escape Routes",
+      "constant": false,
+      "content": "A building, estate, or stronghold may contain hidden passages, servant routes, roof access, or drainage tunnels. Such routes require knowledge of the structure and may be blocked, watched, or damaged. A character cannot assume that every old building has a usable secret passage. Track how the route was discovered and whether it has been checked recently.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 329,
+      "insertion_order": 32900,
+      "keys": [
+        "Secret Passages and Escape Routes",
+        "Secret",
+        "Passages",
+        "Escape",
+        "Routes"
+      ],
+      "name": "WWM.329 | Secret Passages and Escape Routes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.330 | Locks, Seals and Mechanical Security",
+      "constant": false,
+      "content": "Doors, chests, storage rooms, and archives may use locks, seals, or mechanical devices. Opening them may require a key, skill, force, or permission. Breaking a seal can leave evidence. Track the mechanism, who has the key, and whether the item inside is protected by a further trap or social rule. A lockpick does not automatically defeat every design.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 330,
+      "insertion_order": 33000,
+      "keys": [
+        "Locks, Seals and Mechanical Security",
+        "Locks",
+        "Seals",
+        "Mechanical",
+        "Security"
+      ],
+      "name": "WWM.330 | Locks, Seals and Mechanical Security",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.331 | Letters, Tokens and Proof of Introduction",
+      "constant": false,
+      "content": "A letter of introduction, sect token, official seal, or personal keepsake can establish identity or a relationship. Its authenticity may be checked against handwriting, stamp, or a known intermediary. Possession alone does not guarantee the recipient will honour it. Track who issued the item, who it is addressed to, and whether it has been revoked or compromised.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 331,
+      "insertion_order": 33100,
+      "keys": [
+        "Letters, Tokens and Proof of Introduction",
+        "Letters",
+        "Tokens",
+        "Proof",
+        "Introduction"
+      ],
+      "name": "WWM.331 | Letters, Tokens and Proof of Introduction",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.332 | Debt, Pawn and Collateral Agreements",
+      "constant": false,
+      "content": "A person may borrow money or goods against collateral, labour, or a future obligation. The terms may be formal or personal, and disputes can arise over interest, repayment dates, or the value of the collateral. Track the lender, borrower, amount, due date, and witnesses. A debt can influence behaviour without giving the lender unlimited ownership over the debtor.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 332,
+      "insertion_order": 33200,
+      "keys": [
+        "Debt, Pawn and Collateral Agreements",
+        "Debt",
+        "Pawn",
+        "Collateral",
+        "Agreements"
+      ],
+      "name": "WWM.332 | Debt, Pawn and Collateral Agreements",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.333 | Merchant Caravan Security and Route Planning",
+      "constant": false,
+      "content": "A caravan requires drivers, guards, animals, cargo records, and route planning. The risk depends on the season, road condition, local politics, and the value of the goods. A caravan may hire martial escorts but still face delays or shortages. Track each wagon, cargo, guard contract, and destination. Losing one wagon does not necessarily mean the entire caravan has been destroyed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 333,
+      "insertion_order": 33300,
+      "keys": [
+        "Merchant Caravan Security and Route Planning",
+        "Merchant",
+        "Caravan",
+        "Security",
+        "Route",
+        "Planning"
+      ],
+      "name": "WWM.333 | Merchant Caravan Security and Route Planning",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.334 | Market Inspection and Counterfeit Goods",
+      "constant": false,
+      "content": "Markets may contain counterfeit weapons, altered medicines, false antiques, and forged documents. Identifying them requires expertise and evidence. A seller may be deceived as well as a buyer. Track the item's maker, materials, workmanship, and provenance. Do not declare an object counterfeit simply because it is inexpensive or unfamiliar.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 334,
+      "insertion_order": 33400,
+      "keys": [
+        "Market Inspection and Counterfeit Goods",
+        "Market",
+        "Inspection",
+        "Counterfeit",
+        "Goods"
+      ],
+      "name": "WWM.334 | Market Inspection and Counterfeit Goods",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.335 | Apprentice Craftwork and Workshop Training",
+      "constant": false,
+      "content": "Craft apprentices learn through supervised work and repeated practice. A master may allow them to handle simple tasks before granting access to expensive materials or complex orders. Mistakes can waste supplies or damage a commission. Track the apprentice's skill, tools, time, and the degree of supervision. A single success does not make the apprentice a master artisan.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 335,
+      "insertion_order": 33500,
+      "keys": [
+        "Apprentice Craftwork and Workshop Training",
+        "Apprentice",
+        "Craftwork",
+        "Workshop",
+        "Training"
+      ],
+      "name": "WWM.335 | Apprentice Craftwork and Workshop Training",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.336 | Weapon Commission and Custom Fitting",
+      "constant": false,
+      "content": "A custom weapon requires a maker, design brief, suitable materials, time, and testing. The weapon's balance and grip should fit the wielder's body and style. A famous blade cannot be commissioned instantly without a credible source. Track cost, materials, completion date, and any limitation the maker identifies. A custom weapon is not automatically a superior weapon.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 336,
+      "insertion_order": 33600,
+      "keys": [
+        "Weapon Commission and Custom Fitting",
+        "Weapon",
+        "Commission",
+        "Custom",
+        "Fitting"
+      ],
+      "name": "WWM.336 | Weapon Commission and Custom Fitting",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.337 | Medicine Preparation and Storage",
+      "constant": false,
+      "content": "Medicines may require drying, grinding, boiling, fermenting, or controlled storage. Their potency can decline if they are exposed to moisture, heat, or contamination. A healer may need to prepare a remedy before it can be administered. Track ingredients, preparation method, shelf life, and any side effects. Carrying an herb does not mean it is ready to use.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 337,
+      "insertion_order": 33700,
+      "keys": [
+        "Medicine Preparation and Storage",
+        "Medicine",
+        "Preparation",
+        "Storage"
+      ],
+      "name": "WWM.337 | Medicine Preparation and Storage",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.338 | Poison Detection and Delayed Symptoms",
+      "constant": false,
+      "content": "Some poisons have delayed or subtle symptoms, making diagnosis difficult. A victim may not know when or how exposure occurred. Detection may require smell, taste, a test, or a specialist's examination. Track the time of exposure, symptoms, and available evidence. A character who suspects poisoning should not instantly know the exact substance or antidote.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 338,
+      "insertion_order": 33800,
+      "keys": [
+        "Poison Detection and Delayed Symptoms",
+        "Poison",
+        "Detection",
+        "Delayed",
+        "Symptoms"
+      ],
+      "name": "WWM.338 | Poison Detection and Delayed Symptoms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.339 | Water Sources and Safe Drinking",
+      "constant": false,
+      "content": "Streams, wells, cisterns, and stored water differ in reliability. Water may be contaminated by runoff, decay, poison, or deliberate sabotage. Travellers should identify safe sources and carry enough for the route. Track the source, treatment, and quantity. A clear-looking stream is not guaranteed to be safe.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 339,
+      "insertion_order": 33900,
+      "keys": [
+        "Water Sources and Safe Drinking",
+        "Water",
+        "Sources",
+        "Safe",
+        "Drinking"
+      ],
+      "name": "WWM.339 | Water Sources and Safe Drinking",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.340 | Night Travel and Visibility",
+      "constant": false,
+      "content": "Travel at night changes the ability to see landmarks, identify strangers, and avoid hazards. Lamps may reveal a traveller's position while darkness can conceal movement. Curfews and patrols may restrict movement in towns. Track light, weather, local rules, and the character's night-navigation skill. A familiar road may still be dangerous when landmarks are obscured.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 340,
+      "insertion_order": 34000,
+      "keys": [
+        "Night Travel and Visibility",
+        "Night",
+        "Travel",
+        "Visibility"
+      ],
+      "name": "WWM.340 | Night Travel and Visibility",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.341 | Winter Clothing and Cold Exposure",
+      "constant": false,
+      "content": "Cold-weather travel requires suitable clothing, shelter, dry bedding, and enough food. Wet fabric and fatigue increase exposure risk. A martial artist's conditioning does not remove all environmental effects. Track the clothing layers, weather, time exposed, and access to a fire or inn. Frostbite or hypothermia can impair movement and judgement.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 341,
+      "insertion_order": 34100,
+      "keys": [
+        "Winter Clothing and Cold Exposure",
+        "Winter",
+        "Clothing",
+        "Cold",
+        "Exposure"
+      ],
+      "name": "WWM.341 | Winter Clothing and Cold Exposure",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.342 | Summer Heat and Dehydration",
+      "constant": false,
+      "content": "Heat and humidity affect exertion, concentration, and the safe pace of travel. Travellers may need shade, water, and rest. Heavy armour and intense training can increase heat strain. Track the weather, carried water, exertion, and signs of illness. A character should not perform repeated high-intensity feats in extreme heat without consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 342,
+      "insertion_order": 34200,
+      "keys": [
+        "Summer Heat and Dehydration",
+        "Summer",
+        "Heat",
+        "Dehydration"
+      ],
+      "name": "WWM.342 | Summer Heat and Dehydration",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.343 | Local Law and Custom: Differences Between Regions",
+      "constant": false,
+      "content": "Regional customs may govern hospitality, weapons in public, marriage, dispute settlement, and the treatment of strangers. A behaviour accepted in one town may be insulting or unlawful elsewhere. Travellers may make mistakes without malicious intent. Track the local rule, who explains it, and the consequences of a breach. Do not assume one code of etiquette applies across the world.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 343,
+      "insertion_order": 34300,
+      "keys": [
+        "Local Law and Custom: Differences Between Regions",
+        "Local",
+        "Custom",
+        "Differences",
+        "Between",
+        "Regions"
+      ],
+      "name": "WWM.343 | Local Law and Custom: Differences Between Regions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.344 | Temple Pilgrimage and Religious Authority",
+      "constant": false,
+      "content": "A pilgrimage may involve a route, offerings, ritual conduct, and obligations to a temple community. Religious authority differs from political and martial authority. A pilgrim can participate sincerely without understanding every doctrine. Track the shrine, officiant, offering, and any restriction on entry. A pilgrimage may be both a personal journey and a public event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 344,
+      "insertion_order": 34400,
+      "keys": [
+        "Temple Pilgrimage and Religious Authority",
+        "Temple",
+        "Pilgrimage",
+        "Religious",
+        "Authority"
+      ],
+      "name": "WWM.344 | Temple Pilgrimage and Religious Authority",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.345 | Grief Rituals and Memorial Sites",
+      "constant": false,
+      "content": "Families and communities may honour the dead through memorial tablets, graves, offerings, or recurring ceremonies. Practices differ by region and household. A memorial site can also hold historical information or property claims. Track the deceased, the people responsible for the rite, and whether a character has permission to disturb a grave or retrieve an object.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 345,
+      "insertion_order": 34500,
+      "keys": [
+        "Grief Rituals and Memorial Sites",
+        "Grief",
+        "Rituals",
+        "Memorial",
+        "Sites"
+      ],
+      "name": "WWM.345 | Grief Rituals and Memorial Sites",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.346 | Public Entertainment and Travelling Troupes",
+      "constant": false,
+      "content": "Performers and travelling troupes depend on venues, patrons, transport, costumes, and audience support. Their stories and songs may transmit local history or political commentary. A performance may be interrupted by censorship or a security order. Track the organiser, the subject of the performance, and whether the material is fictional, satirical, or based on a real event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 346,
+      "insertion_order": 34600,
+      "keys": [
+        "Public Entertainment and Travelling Troupes",
+        "Public",
+        "Entertainment",
+        "Travelling",
+        "Troupes"
+      ],
+      "name": "WWM.346 | Public Entertainment and Travelling Troupes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.347 | Rumour, Slander and Reputation Repair",
+      "constant": false,
+      "content": "A damaging rumour can spread through inns, markets, sect networks, and official notices. Correcting it may require witnesses, documents, public explanation, or a respected patron. A rumour can remain influential after it is disproven. Track the first source, audience, and evidence. Do not assume a single public statement immediately repairs a damaged reputation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 347,
+      "insertion_order": 34700,
+      "keys": [
+        "Rumour, Slander and Reputation Repair",
+        "Rumour",
+        "Slander",
+        "Reputation",
+        "Repair"
+      ],
+      "name": "WWM.347 | Rumour, Slander and Reputation Repair",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.348 | Local Guides and Paid Expertise",
+      "constant": false,
+      "content": "A guide may know routes, dialects, hazards, and local customs but have limited knowledge beyond their own region. Payment, trust, and safety influence what they disclose. A guide may refuse a dangerous route or conceal a side objective. Track the agreement, route, payment, and whether the guide has recent experience of the area.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 348,
+      "insertion_order": 34800,
+      "keys": [
+        "Local Guides and Paid Expertise",
+        "Local",
+        "Guides",
+        "Paid",
+        "Expertise"
+      ],
+      "name": "WWM.348 | Local Guides and Paid Expertise",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.349 | Maps, Surveying and Route Accuracy",
+      "constant": false,
+      "content": "Maps vary in age, scale, and reliability. A merchant map may prioritise roads and markets, while a military map may omit local paths. Surveying requires time, measurement, and local knowledge. Track the source, date, and known omissions. A route drawn on a map may be blocked by landslide, conflict, construction, or seasonal flooding.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 349,
+      "insertion_order": 34900,
+      "keys": [
+        "Maps, Surveying and Route Accuracy",
+        "Maps",
+        "Surveying",
+        "Route",
+        "Accuracy"
+      ],
+      "name": "WWM.349 | Maps, Surveying and Route Accuracy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.350 | Bridge Ownership and Toll Rights",
+      "constant": false,
+      "content": "Bridges can be controlled by a government office, estate, sect, or local community. Toll collection may fund maintenance or be used as extortion. A bridge's condition affects the safety of people and cargo. Track the owner, toll, guard, and structural state. A traveller may need to negotiate passage even when the bridge is physically open.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 350,
+      "insertion_order": 35000,
+      "keys": [
+        "Bridge Ownership and Toll Rights",
+        "Bridge",
+        "Ownership",
+        "Toll",
+        "Rights"
+      ],
+      "name": "WWM.350 | Bridge Ownership and Toll Rights",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.351 | Ferry Rights and River Customs",
+      "constant": false,
+      "content": "Ferries may have licences, local monopolies, and traditional schedules. Crossing can be delayed by weather, cargo inspection, or military orders. A private boat does not necessarily have permission to dock at every landing. Track the operator, fee, route, and local custom. A river crossing may be an opportunity for encounter or conflict.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 351,
+      "insertion_order": 35100,
+      "keys": [
+        "Ferry Rights and River Customs",
+        "Ferry",
+        "Rights",
+        "River",
+        "Customs"
+      ],
+      "name": "WWM.351 | Ferry Rights and River Customs",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.352 | Fire Safety and Urban Workshop Risks",
+      "constant": false,
+      "content": "Workshops use furnaces, oil, timber, chemicals, and other materials that create fire risks. A small accident can spread through dense buildings. Authorities may impose restrictions after a fire. Track the workshop layout, stored material, water supply, and evacuation routes. A martial fight near a forge or warehouse can cause unintended destruction.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 352,
+      "insertion_order": 35200,
+      "keys": [
+        "Fire Safety and Urban Workshop Risks",
+        "Fire",
+        "Safety",
+        "Urban",
+        "Workshop",
+        "Risks"
+      ],
+      "name": "WWM.352 | Fire Safety and Urban Workshop Risks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.353 | Earthquake and Structural Collapse",
+      "constant": false,
+      "content": "Earthquakes can damage walls, bridges, mines, and mountain paths. Aftershocks may make rescue dangerous. A building that appears standing may have weakened supports. Track the affected area, local warnings, and the ability of rescuers to enter. Do not assume a martial artist can move through unstable rubble without risk.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 353,
+      "insertion_order": 35300,
+      "keys": [
+        "Earthquake and Structural Collapse",
+        "Earthquake",
+        "Structural",
+        "Collapse"
+      ],
+      "name": "WWM.353 | Earthquake and Structural Collapse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.354 | Landslides and Mountain Road Closures",
+      "constant": false,
+      "content": "Heavy rain, erosion, and disturbed slopes can cause landslides that block roads or damage settlements. A route may be temporarily closed while workers clear debris. Detours can add time and expose travellers to different dangers. Track the weather, slope condition, and available labour. A blocked road should remain blocked until a credible repair or alternate route exists.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 354,
+      "insertion_order": 35400,
+      "keys": [
+        "Landslides and Mountain Road Closures",
+        "Landslides",
+        "Mountain",
+        "Road",
+        "Closures"
+      ],
+      "name": "WWM.354 | Landslides and Mountain Road Closures",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.355 | Border Conflicts and Refugee Movement",
+      "constant": false,
+      "content": "A conflict between regional authorities can close routes, displace families, and disrupt trade. Refugees may have lost property or documentation. Local communities may be welcoming or fearful depending on available supplies and political pressure. Track who controls the border, what prompted the displacement, and what aid is available. Do not treat refugees as a homogeneous crowd.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 355,
+      "insertion_order": 35500,
+      "keys": [
+        "Border Conflicts and Refugee Movement",
+        "Border",
+        "Conflicts",
+        "Refugee",
+        "Movement"
+      ],
+      "name": "WWM.355 | Border Conflicts and Refugee Movement",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.356 | Martial Law and Emergency Decrees",
+      "constant": false,
+      "content": "A government or commander may impose emergency rules during rebellion, disaster, or military threat. Curfews, searches, requisitions, and restricted roads affect civilians as well as martial groups. The scope and duration should be stated. Track who issued the decree and whether it has been lawfully extended. A local officer cannot automatically impose national martial law.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 356,
+      "insertion_order": 35600,
+      "keys": [
+        "Martial Law and Emergency Decrees",
+        "Martial",
+        "Emergency",
+        "Decrees"
+      ],
+      "name": "WWM.356 | Martial Law and Emergency Decrees",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.357 | Historical Memory and Competing Oral Accounts",
+      "constant": false,
+      "content": "Local history is preserved through elders, songs, genealogies, official chronicles, and personal testimony. These sources may conflict because they serve different interests or preserve different details. A story passed down for generations may have changed. Track who tells the account and whether other evidence supports it. Do not turn every legend into a literal historical fact.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 357,
+      "insertion_order": 35700,
+      "keys": [
+        "Historical Memory and Competing Oral Accounts",
+        "Historical",
+        "Memory",
+        "Competing",
+        "Oral",
+        "Accounts"
+      ],
+      "name": "WWM.357 | Historical Memory and Competing Oral Accounts",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.358 | The Wanderer's Legal Identity and Passes",
+      "constant": false,
+      "content": "Travel may require a local pass, sect token, merchant seal, or official letter. Such documents can expire or be limited to a route or purpose. A forged pass may be detected by the seal, paper, writing, or issuing register. Track the document's origin, valid dates, and authorised area. Carrying one pass does not grant access to restricted government or sect compounds.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 358,
+      "insertion_order": 35800,
+      "keys": [
+        "The Wanderer's Legal Identity and Passes",
+        "Wanderer's",
+        "Legal",
+        "Identity",
+        "Passes"
+      ],
+      "name": "WWM.358 | The Wanderer's Legal Identity and Passes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.359 | Court Petitions and Dispute Mediation",
+      "constant": false,
+      "content": "A resident may seek a magistrate, elder, sect leader, or patron to resolve a dispute. The chosen forum affects evidence rules and possible outcomes. Mediation can preserve relationships but may require compromise. Track the claimant, respondent, requested remedy, and decision-maker. A settlement is not binding on parties who were not included unless the applicable rule says so.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 359,
+      "insertion_order": 35900,
+      "keys": [
+        "Court Petitions and Dispute Mediation",
+        "Court",
+        "Petitions",
+        "Dispute",
+        "Mediation"
+      ],
+      "name": "WWM.359 | Court Petitions and Dispute Mediation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.360 | Public Works and Labour Corvée",
+      "constant": false,
+      "content": "Roads, bridges, canals, walls, and public buildings require labour and materials. Governments may call for compulsory labour or levy taxes to fund projects. Such duties can provoke resentment, especially when burdens fall unevenly. Track the project, duration, local household obligations, and exemptions. An unfinished public work may shape travel for months or years.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 360,
+      "insertion_order": 36000,
+      "keys": [
+        "Public Works and Labour Corvée",
+        "Public",
+        "Works",
+        "Labour",
+        "Corvée"
+      ],
+      "name": "WWM.360 | Public Works and Labour Corvée",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.361 | Temple Schools and Literacy Access",
+      "constant": false,
+      "content": "Education may occur through temples, private tutors, family teaching, or official schools. Literacy and access to books vary by household status and region. A martial disciple may know a style but struggle to read an old manual. Track the character's education and the language or script involved. Do not assume every educated character has the same knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 361,
+      "insertion_order": 36100,
+      "keys": [
+        "Temple Schools and Literacy Access",
+        "Temple",
+        "Schools",
+        "Literacy",
+        "Access"
+      ],
+      "name": "WWM.361 | Temple Schools and Literacy Access",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.362 | Archives and Record Destruction",
+      "constant": false,
+      "content": "Records can be lost through fire, war, floods, political purge, or deliberate destruction. Reconstructing a history may require copies in multiple locations. An archive's silence is not proof that an event did not occur. Track which records survive and who has access to them. A missing page can be an important clue but not a complete explanation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 362,
+      "insertion_order": 36200,
+      "keys": [
+        "Archives and Record Destruction",
+        "Archives",
+        "Record",
+        "Destruction"
+      ],
+      "name": "WWM.362 | Archives and Record Destruction",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.363 | Local Festivals and Martial Demonstrations",
+      "constant": false,
+      "content": "A festival may include martial demonstrations, processions, contests, and ceremonies. Participants may be invited by a local authority or sect. A demonstration is not necessarily a formal duel. Track the rules, crowd, sponsors, and whether weapons are real or ceremonial. Public performance can affect reputation and attract political attention.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 363,
+      "insertion_order": 36300,
+      "keys": [
+        "Local Festivals and Martial Demonstrations",
+        "Local",
+        "Festivals",
+        "Martial",
+        "Demonstrations"
+      ],
+      "name": "WWM.363 | Local Festivals and Martial Demonstrations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.364 | The Role of Women in Sect and Household Leadership",
+      "constant": false,
+      "content": "Women may serve as martial masters, officials, merchants, healers, household heads, and political patrons. Their authority depends on the individual and institution, not on a single universal social rule. Some sects or families may restrict roles while others recognise women as leaders. Track the local context and individual's position rather than assuming uniform treatment.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 364,
+      "insertion_order": 36400,
+      "keys": [
+        "The Role of Women in Sect and Household Leadership",
+        "Role",
+        "Women",
+        "Sect",
+        "Household",
+        "Leadership"
+      ],
+      "name": "WWM.364 | The Role of Women in Sect and Household Leadership",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.365 | Disguise, False Names and Identity Verification",
+      "constant": false,
+      "content": "A person may use a false name or disguise to evade enemies or enter a restricted place. Verification can involve handwriting, tokens, known habits, family records, or recognition by a trusted contact. A disguise may succeed visually while failing socially. Track what the impersonator knows and which details they cannot reproduce. Do not let a disguise automatically confer authority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 365,
+      "insertion_order": 36500,
+      "keys": [
+        "Disguise, False Names and Identity Verification",
+        "Disguise",
+        "False",
+        "Names",
+        "Identity",
+        "Verification"
+      ],
+      "name": "WWM.365 | Disguise, False Names and Identity Verification",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.366 | Martial Demonstration and Technique Appraisal",
+      "constant": false,
+      "content": "A demonstration can reveal stance, timing, balance, and broad technique category, but not every hidden principle. A skilled observer may identify a likely school or lineage while remaining uncertain. Appraisal requires experience and can be fooled by deliberate misdirection. Track what the observer saw and their confidence. A demonstration does not prove the performer can use the technique under pressure.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 366,
+      "insertion_order": 36600,
+      "keys": [
+        "Martial Demonstration and Technique Appraisal",
+        "Martial",
+        "Demonstration",
+        "Technique",
+        "Appraisal"
+      ],
+      "name": "WWM.366 | Martial Demonstration and Technique Appraisal",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.367 | Confidential Meetings and Message Intermediaries",
+      "constant": false,
+      "content": "A private meeting may require a trusted intermediary, neutral location, and agreed signals. The presence of witnesses can change the willingness to negotiate. A messenger may know only the meeting time and location, not the subject. Track who arranged the meeting, who was invited, and what each participant knows. A secret meeting can still be discovered through surveillance or rumour.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 367,
+      "insertion_order": 36700,
+      "keys": [
+        "Confidential Meetings and Message Intermediaries",
+        "Confidential",
+        "Meetings",
+        "Message",
+        "Intermediaries"
+      ],
+      "name": "WWM.367 | Confidential Meetings and Message Intermediaries",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.368 | Seasonal Trade and Price Shocks",
+      "constant": false,
+      "content": "The price and availability of goods change with harvests, weather, military movement, and transportation costs. A shortage in one region can create a surplus elsewhere. Traders may speculate or withhold supplies. Track the region, date, and commodity. Do not carry one market price unchanged across different cities or seasons.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 368,
+      "insertion_order": 36800,
+      "keys": [
+        "Seasonal Trade and Price Shocks",
+        "Seasonal",
+        "Trade",
+        "Price",
+        "Shocks"
+      ],
+      "name": "WWM.368 | Seasonal Trade and Price Shocks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.369 | The Cost of Long-Distance Travel",
+      "constant": false,
+      "content": "Long journeys consume money, provisions, footwear, animal feed, and time. A traveller may need to replace equipment or negotiate passage along the way. Weather and conflict create delays. Track the journey's length, route, stops, and the party's condition. Fast movement techniques may shorten travel but do not automatically eliminate the needs of companions or cargo.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 369,
+      "insertion_order": 36900,
+      "keys": [
+        "The Cost of Long-Distance Travel",
+        "Cost",
+        "Long-Distance",
+        "Travel"
+      ],
+      "name": "WWM.369 | The Cost of Long-Distance Travel",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.370 | Returning Home and Reintegrating After Conflict",
+      "constant": false,
+      "content": "A wanderer returning to a village or family may find changed relationships, lost property, new leadership, or unresolved grief. A successful mission does not restore an earlier life automatically. Track who remained, what changed during the absence, and whether the character still has a recognised place in the household. Reconciliation may require time and conversation rather than a single reward.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 370,
+      "insertion_order": 37000,
+      "keys": [
+        "Returning Home and Reintegrating After Conflict",
+        "Returning",
+        "Home",
+        "Reintegrating",
+        "After",
+        "Conflict"
+      ],
+      "name": "WWM.370 | Returning Home and Reintegrating After Conflict",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.371 | Regional Dialect and Written Register",
+      "constant": false,
+      "content": "Formal documents, temple texts, merchant contracts, and ordinary speech may use different registers. A character may understand conversation but misread a legal phrase or an archaic script. A scribe can explain wording without confirming the underlying claim. Track the document type, language skill, and interpreter. Misreading a clause can have real consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 371,
+      "insertion_order": 37100,
+      "keys": [
+        "Regional Dialect and Written Register",
+        "Regional",
+        "Dialect",
+        "Written",
+        "Register"
+      ],
+      "name": "WWM.371 | Regional Dialect and Written Register",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.372 | The Jianghu and Official Government: Cooperation and Conflict",
+      "constant": false,
+      "content": "Martial practitioners may cooperate with officials, operate independently, or come into conflict with government rules. A sect's private justice may not be recognised by a magistrate. The same act can be praised in the Jianghu and prosecuted by the state. Track the jurisdiction, the authority invoked, and the social consequences. Do not assume martial reputation places a character above the law.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 372,
+      "insertion_order": 37200,
+      "keys": [
+        "The Jianghu and Official Government: Cooperation and Conflict",
+        "Jianghu",
+        "Official",
+        "Government",
+        "Cooperation",
+        "Conflict"
+      ],
+      "name": "WWM.372 | The Jianghu and Official Government: Cooperation and Conflict",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.373 | The Wanderer's Personal Code and Consequence",
+      "constant": false,
+      "content": "A wanderer may follow vows about killing, helping strangers, repaying debts, or protecting the weak. Personal codes can conflict with sect orders or local law. Breaking a vow may affect relationships and self-respect even when no authority punishes it. Track the actual promise and the people who know it. Do not impose a moral code the player has not chosen.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 373,
+      "insertion_order": 37300,
+      "keys": [
+        "The Wanderer's Personal Code and Consequence",
+        "Wanderer's",
+        "Personal",
+        "Code",
+        "Consequence"
+      ],
+      "name": "WWM.373 | The Wanderer's Personal Code and Consequence",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "expanded-reference",
+        "jianghu",
+        "world-systems"
+      ]
     }
   ]
 }
